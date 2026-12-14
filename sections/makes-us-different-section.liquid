@@ -1,33 +1,80 @@
 <div class="makes-us-different-section section-{{ section.id }}" style="
     --padding-top: {{ section.settings.padding_top }}px;
     --padding-bottom: {{ section.settings.padding_bottom }}px;
+    --background-color: {{ section.settings.backgroundColor }}
   ">
     <div class="makes-us-different__container">
+        <div class="makes-us-different__header">{{ section.settings.heading }}</div>
         <div class="makes-us-different__content">
             <div class="makes-us-different__right-content">
-                <div class="makes-us-different__header">{{ section.settings.heading }}</div>
-                    {% for block in section.blocks limit: 4 %}
-                        <div class="content-card">
-                            {% if block.text_title != blank %}
-                                <div class="card-heading">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
-                                    <path d="M20 6.21777L9 17.2178L4 12.2178" stroke="#3D3529" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
-                                    </svg>
-                                    {{ block.text_title }}
-                                </div>
-                            {% endif %}
-                            {% if block.text_description != blank %}
-                                <p class="card-description">{{ block.text_description }}</p>
-                            {% endif %}
-                        </div>
-                    {% endfor %}
+                {% for block in section.blocks %}
+                    <div class="content-card" {{ block.shopify_attributes }}>
+                        {% if block.settings.text_title != blank %}
+                            <div class="card-heading">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+                                <path d="M20 6.21777L9 17.2178L4 12.2178" stroke="#3D3529" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                                {{ block.settings.text_title }}
+                            </div>
+                        {% endif %}
+                        {% if block.settings.text_description != blank %}
+                            <p class="card-description">{{ block.settings.text_description }}</p>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+            </div>
+            <div class="makes-us-different__left-content">
+                {% if section.settings.leftImage != blank %}
+                    {{ section.settings.leftImage | image_url: width: 470, height: 470 | image_tag: loading: 'lazy', class: "image-1" }}
+                    {{ section.settings.leftSmallImage | image_url: width: 165, height: 165 | image_tag: loading: 'lazy', class: "image-2" }}
+                {% endif %}
             </div>
         </div>
     </div>
 </div>
 
 <style>
-
+    .makes-us-different__header {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .makes-us-different__content {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+    .makes-us-different__right-content {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .makes-us-different__right-content .content-card {
+        max-width: 49.5%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        background-color: #fff;
+        padding: 12px;
+        border: 1px solid #000;
+    }
+    .content-card .card-heading {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+    .content-card .card-heading p, .content-card .card-description {
+        margin: 0;
+    }
+    .makes-us-different__left-content {
+        position: relative;
+    }
+    .makes-us-different__left-content .image-2 {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        border: 4px solid #fff;
+    }
 </style>
 
 {% schema %}
@@ -35,12 +82,28 @@
         "name": "Makes Us Different",
         "settings": [
             {
+                "type": "color",
+                "id": "backgroundColor",
+                "label": "Background",
+                "default": "#faf8f5",
+            },
+            {
                 "type": "richtext",
                 "id": "heading",
                 "label": "Heading"
             },{
                 "type": "header",
                 "content": "Section Spacing"
+            },
+            {
+                "type": "image_picker",
+                "id": "leftImage",
+                "label": "Left Image"
+            },
+            {
+                "type": "image_picker",
+                "id": "lefSmalltImage",
+                "label": "Left Small Image"
             },
             {
                 "type": "range",
