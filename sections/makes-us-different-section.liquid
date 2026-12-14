@@ -26,6 +26,8 @@
             <div class="makes-us-different__left-content">
                 {% if section.settings.leftImage != blank %}
                     {{ section.settings.leftImage | image_url: width: 470, height: 470 | image_tag: loading: 'lazy', class: "image-1" }}
+                {% endif %}
+                {% if section.settings.leftSmallImage != blank %}
                     {{ section.settings.leftSmallImage | image_url: width: 165, height: 165 | image_tag: loading: 'lazy', class: "image-2" }}
                 {% endif %}
             </div>
