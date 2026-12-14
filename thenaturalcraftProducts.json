@@ -1,0 +1,503 @@
+{
+  "products": [
+    {
+      "id": 8200670642308,
+      "title": "Tallow Dream Balm",
+      "handle": "tallow-youthful-glow-balm",
+      "body_html": "\u003Cp\u003E\u003Cstrong\u003EGlow Beyond Your Years – Tallow Balm + Anti-Aging Magic \u003C/strong\u003E\u003C/p\u003E\n\u003Cp\u003EThis isn’t just a moisturizer—it’s a hand-crafted tallow-powered potion of youth. Infused with grass-fed beef tallow for skin, THD Vitamin C, Bakuchiol (nature’s retinol), fiery Astaxanthin, and silky Buriti oil, this tallow balm transforms your face. Fine lines fade, dullness vanishes, and your glow shines firmer and brighter—ancient skincare meets modern radiance in every jar.\u003C/p\u003E",
+      "published_at": "2025-01-29T01:55:52-05:00",
+      "created_at": "2025-01-29T01:55:52-05:00",
+      "updated_at": "2026-12-10T00:23:55-05:00",
+      "vendor": "Astaxathin · Vitamin C · Bakuchiol",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 44695098196100,
+          "title": "1.7 oz Jar",
+          "option1": "1.7 oz Jar",
+          "option2": null,
+          "option3": null,
+          "sku": "",
+          "requires_shipping": false,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "32.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 8200670642308,
+          "created_at": "2025-02-03T11:19:24-05:00",
+          "updated_at": "2026-12-10T00:23:55-05:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 64654520254596,
+          "created_at": "2026-10-23T18:22:27-04:00",
+          "position": 1,
+          "updated_at": "2026-10-23T18:22:30-04:00",
+          "product_id": 8200670642308,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/243dc13f-f0cb-4777-8889-72b8ca4a653b.png?v=1792794150",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 64681584459908,
+          "created_at": "2026-10-24T14:13:35-04:00",
+          "position": 2,
+          "updated_at": "2026-10-25T14:10:58-04:00",
+          "product_id": 8200670642308,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/0327bd14-3ef6-4298-9288-ebf2df575a92.png?v=1792951858",
+          "width": 1217,
+          "height": 1217
+        },
+        {
+          "id": 64707383984260,
+          "created_at": "2026-10-25T14:35:25-04:00",
+          "position": 3,
+          "updated_at": "2026-10-25T14:35:27-04:00",
+          "product_id": 8200670642308,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/Women_Applying_tallow_Dream_Balm_-_text.png?v=1792953327",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 64659476381828,
+          "created_at": "2026-10-23T20:24:46-04:00",
+          "position": 4,
+          "updated_at": "2026-10-23T20:24:48-04:00",
+          "product_id": 8200670642308,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/114927d8-1ca4-4e7b-aa2f-671e69000244.png?v=1792801488",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 64707168043140,
+          "created_at": "2026-10-25T14:06:32-04:00",
+          "position": 5,
+          "updated_at": "2026-10-25T14:06:34-04:00",
+          "product_id": 8200670642308,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/d2a882c2-9efd-4098-ba32-759eae3aa686.png?v=1792951594",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 64710917062788,
+          "created_at": "2026-10-25T19:52:28-04:00",
+          "position": 6,
+          "updated_at": "2026-10-25T19:52:30-04:00",
+          "product_id": 8200670642308,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/2e371af4-4c97-401a-8a25-107de89a28c5.png?v=1792972350",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 65404120400004,
+          "created_at": "2026-11-16T16:11:35-05:00",
+          "position": 7,
+          "updated_at": "2026-11-16T16:11:37-05:00",
+          "product_id": 8200670642308,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/Finger_testing_vivid_orange_balm.png?v=1794863497",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 61727235833988,
+          "created_at": "2026-04-15T20:13:36-04:00",
+          "position": 8,
+          "updated_at": "2026-04-15T20:28:21-04:00",
+          "product_id": 8200670642308,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/TallowBalmHands4KSlightlySpread.png?v=1776299301",
+          "width": 4096,
+          "height": 4096
+        }
+      ],
+      "options": [
+        {
+          "name": "🔥Only 9 Jars Left! Our small-batch tallow sells out as soon as we restock. ",
+          "position": 1,
+          "values": [
+            "1.7 oz Jar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15437288702084,
+      "title": "Oil Melt Cleanser",
+      "handle": "oil-melt-cleanser",
+      "body_html": "\u003Cp\u003E\u003Cstrong\u003ETake off the day. Keep the softness.\u003C/strong\u003E\u003C/p\u003E\n\u003Cp\u003EMakeup, sunscreen and the whole day melt into a silky oil, then turn to a light milk the moment you add water and rinse clean. No tight, squeaky feeling after. Just soft, comfortable skin that is ready for your balm.\u003C/p\u003E\n\u003Cp\u003EBuilt on camellia and rice bran oils, with plum oil for richness, olive squalane, jojoba and papaya ferment. No added fragrance, no essential oils. The soft scent comes from the plum oil and disappears when you rinse.\u003C/p\u003E\n\u003Cp\u003E\u003Cstrong\u003EHow to use:\u003C/strong\u003E Massage two to three pumps over dry skin to loosen makeup and sunscreen. Add a little water, massage again as it turns milky, then rinse.\u003C/p\u003E",
+      "published_at": "2026-10-21T13:54:07-04:00",
+      "created_at": "2026-10-21T13:39:14-04:00",
+      "updated_at": "2026-12-10T00:23:55-05:00",
+      "vendor": "Camellia · Rice · Papaya Enzymes",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 67771291861124,
+          "title": "4 Fl Oz",
+          "option1": "4 Fl Oz",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": false,
+          "taxable": true,
+          "featured_image": null,
+          "available": false,
+          "price": "30.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15437288702084,
+          "created_at": "2026-10-21T13:39:15-04:00",
+          "updated_at": "2026-12-10T00:23:55-05:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 64614692126852,
+          "created_at": "2026-10-22T13:51:47-04:00",
+          "position": 1,
+          "updated_at": "2026-10-22T13:51:50-04:00",
+          "product_id": 15437288702084,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/fde450a6-9f8f-4a66-8acb-75000822b2e7.png?v=1792691510",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 64583499284612,
+          "created_at": "2026-10-21T14:16:46-04:00",
+          "position": 2,
+          "updated_at": "2026-10-21T14:21:55-04:00",
+          "product_id": 15437288702084,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/7a9926c9-5486-4341-a37f-572d00847cf6.png?v=1792606915",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "id": 64614754222212,
+          "created_at": "2026-10-22T13:55:40-04:00",
+          "position": 3,
+          "updated_at": "2026-10-22T13:55:42-04:00",
+          "product_id": 15437288702084,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/79047bda-4060-40f3-ae74-60b67940238c.png?v=1792691742",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 64615239123076,
+          "created_at": "2026-10-22T14:11:08-04:00",
+          "position": 4,
+          "updated_at": "2026-10-22T14:11:10-04:00",
+          "product_id": 15437288702084,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/67c9e802-a06d-4fd0-904f-baa64fd03932.png?v=1792692670",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 64583655555204,
+          "created_at": "2026-10-21T14:24:06-04:00",
+          "position": 5,
+          "updated_at": "2026-10-21T14:24:55-04:00",
+          "product_id": 15437288702084,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/082dc730-1976-42df-8b21-6b38fb0f4810.png?v=1792607095",
+          "width": 825,
+          "height": 825
+        },
+        {
+          "id": 64614554861700,
+          "created_at": "2026-10-22T13:45:21-04:00",
+          "position": 6,
+          "updated_at": "2026-10-22T13:45:23-04:00",
+          "product_id": 15437288702084,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/9b42c6ff-226e-4285-86ce-0c38fd78f4d7.png?v=1792691123",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 64614875431044,
+          "created_at": "2026-10-22T14:02:06-04:00",
+          "position": 7,
+          "updated_at": "2026-10-22T14:02:08-04:00",
+          "product_id": 15437288702084,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/2fd18fdf-1555-4933-8154-22bb9efcb7b9.png?v=1792692128",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "id": 64615193280644,
+          "created_at": "2026-10-22T14:09:44-04:00",
+          "position": 8,
+          "updated_at": "2026-10-22T14:09:46-04:00",
+          "product_id": 15437288702084,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/84faa60a-2ade-4ab9-a92a-b9e9b5f14ae6.png?v=1792692586",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "options": [
+        {
+          "name": "Choose A Size:",
+          "position": 1,
+          "values": [
+            "4 Fl Oz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15495328137348,
+      "title": "Shower Serum",
+      "handle": "shower-serum",
+      "body_html": "\u003Cp\u003EA silky, water-free body serum you smooth onto wet skin right in the shower. It seals in the water already on your skin, so your body stays soft, glowy and comfortable all day, with no greasy feel.\u003C/p\u003E\u003Cp\u003ETurn off the water, smooth on a few pumps, then pat dry. Made with avocado, castor, coconut, macadamia and tamanu oils, shea butter and beeswax, finished with sea buckthorn, rosemary and vitamin E. Softly scented with vanilla oil and a touch of lavender.\u003C/p\u003E",
+      "published_at": "2026-11-15T18:42:29-05:00",
+      "created_at": "2026-11-15T15:56:54-05:00",
+      "updated_at": "2026-12-10T00:23:55-05:00",
+      "vendor": "Natural Craft",
+      "product_type": "Body Care",
+      "tags": [
+        "body"
+      ],
+      "variants": [
+        {
+          "id": 68100626382980,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "34.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15495328137348,
+          "created_at": "2026-11-15T15:56:54-05:00",
+          "updated_at": "2026-12-10T00:23:55-05:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 65363701956740,
+          "created_at": "2026-11-15T18:38:03-05:00",
+          "position": 1,
+          "updated_at": "2026-11-15T18:38:06-05:00",
+          "product_id": 15495328137348,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/8cPUZctM0zGpY5f3.png?v=1794785886",
+          "width": 1600,
+          "height": 2000
+        },
+        {
+          "id": 65363701989508,
+          "created_at": "2026-11-15T18:38:03-05:00",
+          "position": 2,
+          "updated_at": "2026-11-15T18:38:07-05:00",
+          "product_id": 15495328137348,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/pBv3QiEzr12C23y1.png?v=1794785887",
+          "width": 1600,
+          "height": 2000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15495328170116,
+      "title": "Active Bronze",
+      "handle": "active-bronze",
+      "body_html": "\u003Cp\u003EA soft, sheer bronzing balm that melts into skin with your fingertips. Tap it on cheekbones, temples and the bridge of your nose for a warm, sun-kissed glow, then build it up for more.\u003C/p\u003E\u003Cp\u003ELighter than a classic cream balm and fragrance-free, so it blends in seconds and feels like skincare.\u003C/p\u003E",
+      "published_at": "2026-11-15T18:42:30-05:00",
+      "created_at": "2026-11-15T15:56:57-05:00",
+      "updated_at": "2026-12-10T00:23:55-05:00",
+      "vendor": "Natural Craft",
+      "product_type": "Makeup",
+      "tags": [
+        "face"
+      ],
+      "variants": [
+        {
+          "id": 68100626415748,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "35.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15495328170116,
+          "created_at": "2026-11-15T15:56:57-05:00",
+          "updated_at": "2026-12-10T00:23:55-05:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 65363704250500,
+          "created_at": "2026-11-15T18:38:05-05:00",
+          "position": 1,
+          "updated_at": "2026-11-15T18:38:09-05:00",
+          "product_id": 15495328170116,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/BMzW7k4iqO2FNQc4.png?v=1794785889",
+          "width": 1600,
+          "height": 2000
+        },
+        {
+          "id": 65363704283268,
+          "created_at": "2026-11-15T18:38:05-05:00",
+          "position": 2,
+          "updated_at": "2026-11-15T18:38:09-05:00",
+          "product_id": 15495328170116,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/qwKV2Ki4cw817rVf.png?v=1794785889",
+          "width": 1600,
+          "height": 2000
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15506814075012,
+      "title": "Plumping Lip Serum",
+      "handle": "plumping-lip-serum",
+      "body_html": "\u003Cp\u003EA clear plumping lip serum with LineFill for fuller-looking lips, a soft wash of astaxanthin, a hint of vanilla and a cool tingle. Made in small batches in California. No synthetic fragrance.\u003C/p\u003E",
+      "published_at": "2026-11-19T13:52:23-05:00",
+      "created_at": "2026-11-19T13:07:23-05:00",
+      "updated_at": "2026-12-10T00:23:55-05:00",
+      "vendor": "Natural Craft",
+      "product_type": "Lip Serum",
+      "tags": [],
+      "variants": [
+        {
+          "id": 68139831492740,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "20.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 15506814075012,
+          "created_at": "2026-11-19T13:07:24-05:00",
+          "updated_at": "2026-12-10T00:23:55-05:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 65522996543620,
+          "created_at": "2026-11-19T15:56:35-05:00",
+          "position": 1,
+          "updated_at": "2026-11-19T15:56:37-05:00",
+          "product_id": 15506814075012,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/Natural_Craft_Lip_Plumping_Serum.png?v=1795121797",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 65527619584132,
+          "created_at": "2026-11-19T20:58:55-05:00",
+          "position": 2,
+          "updated_at": "2026-11-19T20:58:57-05:00",
+          "product_id": 15506814075012,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/Gallery10_Oilpourtextureshot_1_1.png?v=1795139937",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 65527457480836,
+          "created_at": "2026-11-19T20:47:49-05:00",
+          "position": 3,
+          "updated_at": "2026-11-19T20:47:52-05:00",
+          "product_id": 15506814075012,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/Gallery09_Acaiingredientstill_wordmarkclarity.png?v=1795139272",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 65527403085956,
+          "created_at": "2026-11-19T20:43:56-05:00",
+          "position": 4,
+          "updated_at": "2026-11-19T20:43:59-05:00",
+          "product_id": 15506814075012,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/Gallery08_Editorialbeautystill_nano.png?v=1795139039",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "id": 65527246454916,
+          "created_at": "2026-11-19T20:36:56-05:00",
+          "position": 5,
+          "updated_at": "2026-11-19T20:36:59-05:00",
+          "product_id": 15506814075012,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0607/8758/9252/files/Gallery05_Application_fairfreckledskin_wordmarkreprint.png?v=1795138619",
+          "width": 2048,
+          "height": 2048
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    }
+  ]
+}
