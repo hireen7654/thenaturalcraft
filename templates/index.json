@@ -630,12 +630,20 @@
             "text_title": "<p><em>Deeply </em>Restorative</p>",
             "text_description": "Soothes dryness, softens fine lines, and enhances your skin’s natural radiance."
           }
+        },
+        "group_znDKFe": {
+          "type": "group",
+          "settings": {
+            "text_title": "<p><em>No Compromises</em></p>",
+            "text_description": "We prioritize purity, performance, and skin health— with out the fillers, harsh chemicals, and anything unnecessary."
+          }
         }
       },
       "block_order": [
         "group_6DGzgG",
         "group_kFet7A",
-        "group_JNHmF3"
+        "group_JNHmF3",
+        "group_znDKFe"
       ],
       "name": "Makes Us Different",
       "settings": {
