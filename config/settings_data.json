@@ -216,7 +216,7 @@
   },
   "platform_customizations": {
     "custom_css": [
-      "header .header-logo img {}"
+      ".custom-section-content .group-block img {width: 97px; height: 97px;}"
     ]
   }
 }
