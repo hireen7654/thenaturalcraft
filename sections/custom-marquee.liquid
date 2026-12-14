@@ -1,0 +1,158 @@
+<div class="custom-marquee custom-marquee-{{ section.id }}">
+    <div class="cutom-marquee-container">
+        <div class="cutom-marquee-grid-content-wrapper">
+            <div class="cutom-marquee-grid-content">
+                {% for block in section.blocks %}
+                    <div class="marquee__card"
+                        {{ block.shopify_attributes }}>
+
+                        {% if block.settings.image != blank %}
+                        <div class="icon-wrapper">{{
+                            block.settings.image
+                            | image_url: width: 24
+                            | image_tag: loading: 'lazy'
+                        }}</div>
+                        {% endif %}
+
+                        {% if block.settings.text != blank %}
+                        <p>{{ block.settings.text }}</p>
+                        {% endif %}
+
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+        <div class="cutom-marquee-grid-content-wrapper swiper mySwiper">
+            <div class="cutom-marquee-grid-content swiper-wrapper">
+                {% for block in section.blocks %}
+                    <div class="marquee__card swiper-slide"
+                        {{ block.shopify_attributes }}>
+
+                        {% if block.settings.image != blank %}
+                        <div class="icon-wrapper">{{
+                            block.settings.image
+                            | image_url: width: 24
+                            | image_tag: loading: 'lazy'
+                        }}</div>
+                        {% endif %}
+
+                        {% if block.settings.text != blank %}
+                        <p>{{ block.settings.text }}</p>
+                        {% endif %}
+
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .custom-marquee {
+        width: 100%;
+        overflow: hidden;
+        background: #272727;
+        padding: 10px;
+    }
+    .custom-marquee .cutom-marquee-container {
+        width: 100%;
+        max-width: 1400px;
+        margin: auto;
+    }
+    .custom-marquee .cutom-marquee-grid-content {
+        display: flex;
+        flex-shrink: 0;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .custom-marquee .marquee__card {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        height: 24px !important;
+    }
+    .custom-marquee .icon-wrapper {
+        max-width: 24px;
+    }
+    .custom-marquee .marquee__card p {
+        color: {{ section.settings.text_color }};
+        margin: 0;
+    }
+    .custom-marquee .cutom-marquee-grid-content-wrapper.swiper {
+        display: none;
+    }
+    @media (max-width: 1024px) {
+        .cutom-marquee-grid-content-wrapper {
+            display: flex;
+            gap: 14px;
+        }
+        {% comment %} .custom-marquee .cutom-marquee-grid-content {
+            animation: block-wrapper 30s linear infinite;
+        } {% endcomment %}
+        .custom-marquee .cutom-marquee-grid-content-wrapper:not(.swiper) {
+            display: none;
+        }
+        .custom-marquee .cutom-marquee-grid-content-wrapper.swiper {
+            display: flex;
+            align-items: center;
+        }
+        .custom-marquee .marquee__card {
+            justify-content: center;
+        }
+    }
+    @keyframes block-wrapper {
+        0% {
+            -webkit-transform: translateX(0);
+            transform: translateX(0);
+        }
+        100% {
+            -webkit-transform: translateX(-100%);
+            transform: translateX(-100%);
+        }
+    }
+</style>
+
+{% schema %}
+{
+  "name": "Custom Marquee",
+  "max_blocks": 4,
+  "settings": [
+        {
+            "type": "color",
+            "id": "text_color",
+            "label": "Text color",
+            "default": "#ffffff"
+        }
+    ],
+  "blocks": [
+    {
+      "type": "group",
+      "name": "Group",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Marquee",
+      "blocks": [
+        { "type": "group" },
+        { "type": "group" },
+        { "type": "group" },
+        { "type": "group" }
+      ]
+    }
+  ]
+}
+{% endschema %}

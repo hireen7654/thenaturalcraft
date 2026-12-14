@@ -1,0 +1,440 @@
+
+{% liquid
+  assign fan_videos = shop.metaobjects.fans_video.values
+%}
+
+<section
+  class="fans-video-section"
+  id="FansVideo-{{ section.id }}"
+>
+  {% if section.settings.heading != blank %}
+    <h2 class="fans-video-heading">
+      {{ section.settings.heading }}
+    </h2>
+  {% endif %}
+
+  <div class="fans-video-carousel owl-carousel owl-theme">
+
+    {% for item in fan_videos %}
+
+      {% liquid
+        assign review_video = item.video.value
+        assign review_product = item.product.value
+        assign product_image = item.product_image.value
+        assign product_name = item.product_name.value
+      %}
+
+      {% if review_video != blank %}
+        <div class="fans-video-card">
+
+          <!-- VIDEO -->
+          <div class="fans-video-media">
+            {% if review_video.preview_image != blank %}
+              <img
+                class="fans-video-poster"
+                src="{{ review_video.preview_image | image_url: width: 900 }}"
+                alt="{{ product_name | escape }}"
+                loading="lazy"
+                width="900px"
+                height= "auto"
+              >
+            {% endif %}
+            {{
+              review_video
+              | video_tag:
+                controls: false,
+                autoplay: false,
+                loop: false,
+                muted: false,
+                playsinline: true,
+                preload: 'metadata',
+                class: 'fans-video-player'
+            }}
+
+            <button
+              type="button"
+              class="fans-video-play"
+              aria-label="Play customer review"
+            >
+              <span>▶</span>
+            </button>
+
+          </div>
+
+          <!-- PRODUCT INFORMATION -->
+          <a
+            class="fans-video-product"
+            {% if review_product != blank %}
+              href="{{ review_product.url }}"
+            {% else %}
+              href="#"
+            {% endif %}
+          >
+
+            <div class="fans-video-product-image">
+
+              {% if product_image != blank %}
+                {{
+                  product_image
+                  | image_url: width: 100
+                  | image_tag:
+                    loading: 'lazy',
+                    alt: product_name
+                }}
+
+              {% elsif review_product.featured_image != blank %}
+                {{
+                  review_product.featured_image
+                  | image_url: width: 100
+                  | image_tag:
+                    loading: 'lazy',
+                    alt: review_product.title
+                }}
+              {% endif %}
+
+            </div>
+
+            <span class="fans-video-product-name">
+              {% if product_name != blank %}
+                {{ product_name }}
+              {% elsif review_product != blank %}
+                {{ review_product.title }}
+              {% endif %}
+            </span>
+
+          </a>
+
+        </div>
+      {% endif %}
+
+    {% endfor %}
+
+  </div>
+</section>
+
+<style>
+  #FansVideo-{{ section.id }} {
+    padding: 10px 0 30px;
+    overflow: hidden;
+    background: {{ section.settings.background_color }};
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-heading {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 400;
+    margin: 0 15px 20px;
+    color: #40382d;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-carousel {
+    width: 100%;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-card {
+    padding: 0 8px;
+  }
+
+  /* VIDEO */
+
+  #FansVideo-{{ section.id }} .fans-video-media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: #eee;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-poster,
+  #FansVideo-{{ section.id }} .fans-video-player {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-poster {
+    z-index: 1;
+    cursor: pointer;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-media.is-playing
+  .fans-video-poster {
+    display: none;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-play {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 46px;
+    height: 46px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255,255,255,.65);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-play span {
+    margin-left: 3px;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-media.is-playing
+  .fans-video-play {
+    display: none;
+  }
+
+  /* PRODUCT INFO */
+
+  #FansVideo-{{ section.id }} .fans-video-product {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 64px;
+    padding: 8px;
+    border: 1px solid #a49d94;
+    margin-top: 8px;
+    color: #51483d;
+    text-decoration: none;
+    font-size: 12px;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-product-image {
+    width: 35px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  #FansVideo-{{ section.id }} .fans-video-product-name {
+    line-height: 1.4;
+  }
+
+  /* NAVIGATION */
+
+  #FansVideo-{{ section.id }} .owl-nav {
+    display: none;
+  }
+
+  #FansVideo-{{ section.id }} .owl-dots {
+    text-align: center;
+    margin-top: 18px;
+  }
+
+  #FansVideo-{{ section.id }} .owl-dot span {
+    display: block;
+    width: 8px;
+    height: 8px;
+    margin: 5px;
+    background: #ccc;
+    border-radius: 50%;
+  }
+
+  #FansVideo-{{ section.id }} .owl-dot.active span {
+    background: #40382d;
+  }
+
+  @media(max-width: 600px) {
+    #FansVideo-{{ section.id }} .fans-video-card {
+      padding: 0 5px;
+    }
+
+    #FansVideo-{{ section.id }} .fans-video-heading {
+      margin-bottom: 15px;
+    }
+  }
+</style>
+
+<script>
+(function() {
+  function initFansVideoSlider() {
+    var section = document.getElementById(
+      'FansVideo-{{ section.id }}'
+    );
+
+    if (!section || !window.jQuery ||
+        !jQuery.fn.owlCarousel) return;
+
+    var carousel = jQuery(
+      section.querySelector('.fans-video-carousel')
+    );
+
+    if (carousel.hasClass('owl-loaded')) return;
+
+    carousel.owlCarousel({
+      loop: true,
+      margin: 0,
+      nav: false,
+      dots: false,
+      autoplay: false,
+      smartSpeed: 500,
+      slideBy: 1,
+
+      responsive: {
+        0: {
+          items: 1.5
+        },
+        600: {
+          items: 3
+        },
+        1000: {
+          items: 4
+        },
+        1400: {
+          items: 4.5
+        }
+      }
+    });
+
+    // PLAY / PAUSE VIDEO
+    section.addEventListener('click', function(event) {
+      var playButton = event.target.closest('.fans-video-play'), videoPoster = event.target.classList.contains("fans-video-poster") || event.target.closest('.fans-video-poster');
+
+      if (!playButton && !videoPoster) return;
+      var card;
+      if(playButton) {
+        card = playButton.closest('.fans-video-card');
+      } else {
+        card = event.target.closest('.fans-video-card');
+      }
+      var media = card.querySelector('.fans-video-media');
+      var video = card.querySelector('video');
+
+      // Pause other videos
+      section.querySelectorAll('video').forEach(function(otherVideo) {
+        if (otherVideo !== video) {
+          otherVideo.pause();
+
+          otherVideo.closest('.fans-video-media')
+            .classList.remove('is-playing');
+        }
+      });
+
+      video.controls = true;
+
+      video.play().then(function() {
+        media.classList.add('is-playing');
+      }).catch(function(error) {
+        console.warn('Video playback failed:', error);
+      });
+    });
+
+    // Restore play button after video ends
+    section.addEventListener('ended', function(event) {
+      if (event.target.tagName === 'VIDEO') {
+        var media = event.target.closest('.fans-video-media');
+
+        if (media) {
+          media.classList.remove('is-playing');
+        }
+
+        event.target.controls = false;
+      }
+    }, true);
+
+    // Pause videos when slider moves
+    carousel.on('changed.owl.carousel', function() {
+      section.querySelectorAll('video').forEach(function(video) {
+        video.pause();
+
+        var media = video.closest('.fans-video-media');
+        if (media) {
+          media.classList.remove('is-playing');
+        }
+
+        video.controls = false;
+      });
+    });
+  }
+
+  function waitForOwl() {
+    var attempts = 0;
+
+    var timer = setInterval(function() {
+      attempts++;
+
+      if (window.jQuery && jQuery.fn.owlCarousel) {
+        clearInterval(timer);
+        initFansVideoSlider();
+      }
+
+      if (attempts >= 50) {
+        clearInterval(timer);
+        console.warn('Owl Carousel is not available.');
+      }
+    }, 100);
+  }
+
+  waitForOwl();
+
+  document.addEventListener('shopify:section:load', function(event) {
+    if (event.target.querySelector(
+      '#FansVideo-{{ section.id }}'
+    )) {
+      waitForOwl();
+    }
+  });
+
+  document.addEventListener('shopify:section:unload', function(event) {
+    if (event.target.querySelector(
+      '#FansVideo-{{ section.id }}'
+    )) {
+      var section = event.target.querySelector(
+        '#FansVideo-{{ section.id }}'
+      );
+
+      section.querySelectorAll('video').forEach(function(video) {
+        video.pause();
+      });
+
+      var carousel = section.querySelector('.fans-video-carousel');
+
+      if (carousel && window.jQuery) {
+        var $carousel = jQuery(carousel);
+
+        if ($carousel.hasClass('owl-loaded')) {
+          $carousel.trigger('destroy.owl.carousel');
+        }
+      }
+    }
+  });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Fans Video Reviews",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Section Heading",
+      "default": "Loved By Hundreds Of Raving Fans"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#faf8f5"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Fans Video Reviews"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,818 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero_jVaWmY": {
+      "type": "hero",
+      "blocks": {
+        "group_fRfQKF": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "image_qdf8ty": {
+              "type": "image",
+              "name": "t:names.image",
+              "settings": {
+                "image": "shopify://shop_images/icon-review-5-star-white.svg",
+                "link": "",
+                "image_ratio": "adapt",
+                "width": "custom",
+                "custom_width": 8,
+                "width_mobile": "custom",
+                "custom_width_mobile": 8,
+                "height": "fit",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_XtXDQW": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p><strong>THOUSANDS </strong>OF GLOWING WOMEN&nbsp;</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "#ffffff",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_qdf8ty",
+            "text_XtXDQW"
+          ]
+        },
+        "text_YLPk4p": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h1>Pure, handcrafted</h1><h1><em>tallow</em> balm.</h1>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h1",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "{{ settings.color_palette.background }}",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_hEcPjQ": {
+          "type": "text",
+          "name": "t:names.text",
+          "settings": {
+            "text": "<p><em>Soft on your skin, made with love, and packed with nature’s best—because your glow deserves nothing less.</em></p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "#ffffff",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "group_irDThN": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "custom",
+            "custom_width": 20,
+            "width_mobile": "custom",
+            "custom_width_mobile": 20,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "button_FDA3VJ": {
+              "type": "button",
+              "name": "t:names.button",
+              "settings": {
+                "label": "Get glowing skin now",
+                "link": "shopify://collections/all",
+                "open_in_new_tab": false,
+                "style_class": "button-custom",
+                "custom_button_background": "#ffffff",
+                "custom_button_text": "#000000",
+                "custom_button_border": "rgba(0,0,0,0)",
+                "link_text_color": "",
+                "width": "custom",
+                "custom_width": 100,
+                "width_mobile": "custom",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            },
+            "group_nHQqxL": {
+              "type": "group",
+              "name": "t:names.group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "center",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 6,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "background_media": "none",
+                "background_color": "",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "image_RTg686": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/secure.svg",
+                    "link": "",
+                    "image_ratio": "adapt",
+                    "width": "custom",
+                    "custom_width": 4,
+                    "width_mobile": "custom",
+                    "custom_width_mobile": 1,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_color": "",
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_BFWEtn": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>100% money back guarantee</p>",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "custom",
+                    "font": "var(--font-body--family)",
+                    "font_size": "0.75rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "#ffffff",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_RTg686",
+                "text_BFWEtn"
+              ]
+            }
+          },
+          "block_order": [
+            "button_FDA3VJ",
+            "group_nHQqxL"
+          ]
+        }
+      },
+      "block_order": [
+        "group_fRfQKF",
+        "text_YLPk4p",
+        "text_hEcPjQ",
+        "group_irDThN"
+      ],
+      "name": "t:names.hero",
+      "settings": {
+        "media_type_1": "image",
+        "image_1": "shopify://shop_images/image.png",
+        "media_type_2": "image",
+        "stack_media_on_mobile": false,
+        "custom_mobile_media": false,
+        "media_type_1_mobile": "image",
+        "media_type_2_mobile": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "flex-end",
+        "align_baseline": true,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 24,
+        "section_width": "page-width",
+        "section_height": "large",
+        "section_height_custom": 50,
+        "background_color": "rgba(0,0,0,0)",
+        "toggle_overlay": true,
+        "overlay_color": "#12121266",
+        "overlay_style": "gradient",
+        "gradient_direction": "to bottom",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "single_review_section_7ULGLR": {
+      "type": "single-review-section",
+      "name": "Single Review Section",
+      "settings": {
+        "super_text": "Why Women Are Falling in Love",
+        "title": "<h5>\"This is my glow-up in a jar! Hydrates all day, smells like a dream, and my skin’s never looked healthier. I’m hooked!\"</h5>",
+        "image": "shopify://shop_images/Thumbnail_2.jpg",
+        "text": "Bree S."
+      }
+    },
+    "skin_obsession_8PM8HJ": {
+      "type": "skin-obsession",
+      "blocks": {
+        "benefit_Lz88G8": {
+          "type": "benefit",
+          "settings": {
+            "benefit": "SKIN RADIANCE"
+          }
+        },
+        "benefit_6paF79": {
+          "type": "benefit",
+          "settings": {
+            "benefit": "SKIN RADIANCE"
+          }
+        },
+        "benefit_R9rE4Y": {
+          "type": "benefit",
+          "settings": {
+            "benefit": "SKIN RADIANCE"
+          }
+        },
+        "benefit_VLtKmh": {
+          "type": "benefit",
+          "settings": {
+            "benefit": "SKIN RADIANCE"
+          }
+        },
+        "benefit_79E8NY": {
+          "type": "benefit",
+          "settings": {
+            "benefit": "SKIN RADIANCE"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_Lz88G8",
+        "benefit_6paF79",
+        "benefit_R9rE4Y",
+        "benefit_VLtKmh",
+        "benefit_79E8NY"
+      ],
+      "name": "Skin Obsession",
+      "settings": {
+        "heading": "Your Skin's New Obsession",
+        "link_text": "SHOP TALLOW BALMS",
+        "link_collection": "shop-all",
+        "left_image": "shopify://shop_images/e77ef71026c165d5caab8e7494a016d7_1_1.png"
+      }
+    },
+    "balm_benefits_tabs_ETmhLh": {
+      "type": "balm-benefits-tabs",
+      "blocks": {
+        "benefit_Ly8TYz": {
+          "type": "benefit",
+          "settings": {
+            "tab": "everything",
+            "side": "left",
+            "title": "Deeply Hydrates and Moisturizes",
+            "description": "<p>Packed with nourishing tallow for intense hydration and soft, supple skin</p>"
+          }
+        },
+        "benefit_EHNwMB": {
+          "type": "benefit",
+          "settings": {
+            "tab": "everything",
+            "side": "left",
+            "title": "Multipurpose skincare",
+            "description": "<p>Packed with nourishing tallow for intense hydration and soft, supple skin</p>"
+          }
+        },
+        "benefit_LiQXaA": {
+          "type": "benefit",
+          "settings": {
+            "tab": "everything",
+            "side": "left",
+            "title": "Warm Vanilla Scent",
+            "description": "<p>Lightly scented with real vanilla EO, this balm delivers a subtle, comforting aroma that soothes the senses and elevates your skincare ritual.</p>"
+          }
+        },
+        "benefit_YkQtNi": {
+          "type": "benefit",
+          "settings": {
+            "tab": "everything",
+            "side": "left",
+            "title": "Soothes and repairs",
+            "description": "<p>Packed with nourishing tallow for intense hydration and soft, supple skin</p>"
+          }
+        },
+        "benefit_PQchUy": {
+          "type": "benefit",
+          "settings": {
+            "tab": "everything",
+            "side": "right",
+            "title": "100% Natural Ingredients",
+            "description": "<p>Made with <strong>All Natural and 20% Organic Ingredients</strong>, free from parabens, synthetic fragrances, and harsh chemicals.</p>"
+          }
+        },
+        "benefit_Dm44Na": {
+          "type": "benefit",
+          "settings": {
+            "tab": "everything",
+            "side": "right",
+            "title": "Gentle and safe",
+            "description": "<p>Formulated for all skin types, even the most sensitive, with pure, non-toxic ingredients that nourish without irritation.</p>"
+          }
+        },
+        "benefit_n7PKkR": {
+          "type": "benefit",
+          "settings": {
+            "tab": "everything",
+            "side": "right",
+            "title": "Protects against harsh weather",
+            "description": "<p>Shields skin from cold, wind, and dryness, keeping it smooth and healthy all year round.</p>"
+          }
+        },
+        "benefit_b6qfk9": {
+          "type": "benefit",
+          "settings": {
+            "tab": "everything",
+            "side": "right",
+            "title": "💛 Handcrafted in California",
+            "description": "<p>Ethically sourced, small-batch crafted, and made with eco-conscious, high-quality ingredients for ultimate purity.</p>"
+          }
+        },
+        "benefit_CQx6Nm": {
+          "type": "benefit",
+          "settings": {
+            "tab": "youthful",
+            "side": "left",
+            "title": "Deeply Hydrates and Moisturizes",
+            "description": "<p>Packed with nourishing tallow for intense hydration and soft, supple skin</p>"
+          }
+        },
+        "benefit_GMthTX": {
+          "type": "benefit",
+          "settings": {
+            "tab": "youthful",
+            "side": "left",
+            "title": "Youthful Skin Glow",
+            "description": "<p>Write your product benefit description here.</p>"
+          }
+        },
+        "benefit_Fq6LmY": {
+          "type": "benefit",
+          "settings": {
+            "tab": "youthful",
+            "side": "left",
+            "title": "Multipurpose skincare",
+            "description": "<p>Packed with nourishing tallow for intense hydration and soft, supple skin</p>"
+          }
+        },
+        "benefit_UXLB6m": {
+          "type": "benefit",
+          "settings": {
+            "tab": "youthful",
+            "side": "left",
+            "title": "Multipurpose skincare",
+            "description": "<p>Packed with nourishing tallow for intense hydration and soft, supple skin</p>"
+          }
+        },
+        "benefit_eTPJKU": {
+          "type": "benefit",
+          "settings": {
+            "tab": "youthful",
+            "side": "right",
+            "title": "Protects against harsh weather",
+            "description": "<p>Shields skin from extreme weather conditions like cold winters and windy climates</p>"
+          }
+        },
+        "benefit_9PjcKn": {
+          "type": "benefit",
+          "settings": {
+            "tab": "youthful",
+            "side": "right",
+            "title": "Protects against harsh weather",
+            "description": "<p>Shields skin from extreme weather conditions like cold winters and windy climates</p>"
+          }
+        },
+        "benefit_fxxxFc": {
+          "type": "benefit",
+          "settings": {
+            "tab": "youthful",
+            "side": "right",
+            "title": "Protects against harsh weather",
+            "description": "<p>Shields skin from extreme weather conditions like cold winters and windy climates</p>"
+          }
+        },
+        "benefit_84CDTa": {
+          "type": "benefit",
+          "settings": {
+            "tab": "youthful",
+            "side": "right",
+            "title": "Protects against harsh weather",
+            "description": "<p>Shields skin from extreme weather conditions like cold winters and windy climates</p>"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_Ly8TYz",
+        "benefit_EHNwMB",
+        "benefit_LiQXaA",
+        "benefit_YkQtNi",
+        "benefit_PQchUy",
+        "benefit_Dm44Na",
+        "benefit_n7PKkR",
+        "benefit_b6qfk9",
+        "benefit_CQx6Nm",
+        "benefit_GMthTX",
+        "benefit_Fq6LmY",
+        "benefit_UXLB6m",
+        "benefit_eTPJKU",
+        "benefit_9PjcKn",
+        "benefit_fxxxFc",
+        "benefit_84CDTa"
+      ],
+      "name": "Balm Benefits Tabs",
+      "settings": {
+        "heading": "The Only Balm...",
+        "subheading": "You'll Ever Need.",
+        "tab_one_label": "EVERYTHING BALM",
+        "tab_one_image": "shopify://shop_images/image_3.png",
+        "tab_two_label": "YOUTHFUL GLOW",
+        "tab_two_image": "shopify://shop_images/Tallow_youthful_glow_1.png",
+        "button_text": "SHOP EVERYTHING",
+        "button_link": "shopify://collections/shop-all",
+        "background_color": "#faf8f5"
+      }
+    },
+    "product_list_fa6P9H": {
+      "type": "product-list",
+      "blocks": {
+        "static-header": {
+          "type": "_product-list-content",
+          "name": "t:names.header",
+          "static": true,
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "product_list_text_YFtzcL": {
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
+              "settings": {
+                "text": "<h3>{{ closest.collection.title }}</h3>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h4",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "product_list_button_MWeP9V": {
+              "type": "_product-list-button",
+              "name": "t:names.product_list_button",
+              "settings": {
+                "label": "View all",
+                "open_in_new_tab": false,
+                "style_class": "link",
+                "custom_button_background": "{{ settings.color_palette.foreground }}",
+                "custom_button_text": "{{ settings.color_palette.background }}",
+                "custom_button_border": "{{ settings.color_palette.background }}",
+                "link_text_color": "",
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_list_text_YFtzcL",
+            "product_list_button_MWeP9V"
+          ]
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 4,
+            "background_color": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "product_card_gallery_677WP3": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "adapt",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "product_title_YXxMTj": {
+              "type": "product-title",
+              "name": "t:names.product_title",
+              "settings": {
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 4,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "price_JQzVV4": {
+              "type": "price",
+              "name": "t:names.product_price",
+              "settings": {
+                "show_sale_price_first": true,
+                "show_installments": false,
+                "show_tax_info": false,
+                "type_preset": "h6",
+                "width": "100%",
+                "alignment": "left",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "text_color": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_card_gallery_677WP3",
+            "product_title_YXxMTj",
+            "price_JQzVV4"
+          ]
+        }
+      },
+      "name": "t:names.product_list",
+      "settings": {
+        "collection": "all",
+        "layout_type": "grid",
+        "carousel_on_mobile": false,
+        "max_products": 8,
+        "columns": 4,
+        "mobile_columns": "2",
+        "mobile_card_size": "60cqw",
+        "columns_gap": 8,
+        "rows_gap": 24,
+        "icons_style": "arrow",
+        "icons_shape": "none",
+        "section_width": "page-width",
+        "horizontal_alignment": "flex-start",
+        "gap": 28,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
+    "video_review_slider_kMJEPd": {
+      "type": "video-review-slider",
+      "name": "Fans Video Reviews",
+      "settings": {
+        "heading": "Loved By Hundreds Of Raving Fans",
+        "background_color": "#faf8f5"
+      }
+    }
+  },
+  "order": [
+    "hero_jVaWmY",
+    "single_review_section_7ULGLR",
+    "skin_obsession_8PM8HJ",
+    "balm_benefits_tabs_ETmhLh",
+    "video_review_slider_kMJEPd",
+    "product_list_fa6P9H"
+  ]
+}

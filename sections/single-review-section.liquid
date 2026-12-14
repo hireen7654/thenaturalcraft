@@ -1,0 +1,102 @@
+<div class="single-review-section review-section-{{ section.id }} {% if section.settings.section_height == 'auto' %} hero--no-blocks-auto-height{% endif %}">
+    <div class="section--page-width container">
+        <div class="single-review-wrapper">
+            <div class="super-title">{{ section.settings.super_text }}</div>
+            <div class="title">{{ section.settings.title }}</div>
+            <div class="img-wrapper">
+                {{
+                    section.settings.image
+                    | image_url: width: 90
+                    | image_tag: loading: 'lazy'
+                }}
+            </div>
+            <div class="author-name">{{ section.settings.text }}</div>
+            <div class="verified">
+                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="16" viewBox="0 0 17 16" fill="none">
+                  <rect x="0.938721" y="0.0212402" width="15.1224" height="15.1224" rx="7.56122" fill="white"></rect>
+                  <path d="M11.6835 5.5271L7.30596 10.3026L5.31616 8.13192" stroke="#3D3529" stroke-width="1.19388" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <span>Verified Glow Goddess</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .single-review-section {
+        background: url(https://cdn.shopify.com/s/files/1/0862/9646/1530/files/image_9.png?v=1796964717) no-repeat center;
+        background-size: cover;
+        padding: 40px 20px;
+    }
+    .single-review-section .single-review-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        flex-direction: column;
+    }
+    .single-review-section .super-title {
+        color: #3D3529;
+        text-align: center;
+        font-family: Inter;
+        font-size: 13px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 100%;
+        letter-spacing: 2.6px;
+        text-transform: uppercase;
+    }
+    .single-review-section .title * {
+        color: #3D3529;
+        text-align: center;
+        font-size: 32px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        letter-spacing: -0.96px;
+        max-width: 1200px;
+        margin: 10px auto;
+    }
+    .single-review-section .img-wrapper {
+        max-width: 90px;
+    }
+    .verified {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+</style>
+
+{% schema %}
+{
+    "name": "Single Review Section",
+    "settings" : [
+        {
+            "type": "text",
+            "id": "super_text",
+            "label": "Super Text"
+        },
+        {
+            "type": "richtext",
+            "id": "title",
+            "label": "Title"
+        },
+        {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Author Image"
+        },
+        {
+            "type": "text",
+            "id": "text",
+            "label": "Text"
+        },
+    ],
+    "presets": [
+        {
+            "name": "Single Review Section",
+        },
+    ]
+}
+{% endschema %}

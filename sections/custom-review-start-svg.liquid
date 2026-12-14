@@ -1,0 +1,54 @@
+
+<section class="custom-svg-section">
+
+  <div class="custom-svg-section__container">
+
+    {% if section.settings.icon_asset != blank %}
+        <img
+            src="{{ section.settings.icon_asset | asset_url }}"
+            alt="Review Stars"
+            width="96"
+            height="16"
+            loading="lazy"
+        >
+    {% endif %}
+
+  </div>
+
+</section>
+
+<style>
+  .custom-svg-section {
+    {% comment %} padding: 40px 20px; {% endcomment %}
+    text-align: center;
+  }
+
+  .custom-svg-section__icon {
+    height: 16px;
+  }
+
+  .custom-svg-section__icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Custom SVG Icon",
+  "settings": [
+    {
+        "type": "text",
+        "id": "icon_asset",
+        "label": "SVG Icon Filename",
+        "default": "icon-review-5-star-white.svg"
+    },
+  ],
+  "presets": [
+    {
+      "name": "Custom SVG Icon"
+    }
+  ]
+}
+{% endschema %}
