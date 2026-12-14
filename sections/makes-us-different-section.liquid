@@ -1,0 +1,95 @@
+<div class="makes-us-different-section section-{{ section.id }}" style="
+    --padding-top: {{ section.settings.padding_top }}px;
+    --padding-bottom: {{ section.settings.padding_bottom }}px;
+  ">
+    <div class="makes-us-different__container">
+        <div class="makes-us-different__content">
+            <div class="makes-us-different__right-content">
+                <div class="makes-us-different__header">{{ section.settings.heading }}</div>
+                    {% for content in section.blocks limit: 4 %}
+                        <div class="content-card">
+                            {% if content.text_title != blank %}
+                                <div class="card-heading">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+                                    <path d="M20 6.21777L9 17.2178L4 12.2178" stroke="#3D3529" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </svg>
+                                    {{ content.text_title }}
+                                </div>
+                            {% endif %}
+                            {% if content.text_description != blank %}
+                                <p class="card-description">{{ content.text_description }}</p>
+                            {% endif %}
+                        </div>
+                    {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+
+</style>
+
+{% schema %}
+    {
+        "name": "Makes Us Different",
+        "settings": [
+            {
+                "type": "richtext",
+                "id": "heading",
+                "label": "Heading"
+            },{
+                "type": "header",
+                "content": "Section Spacing"
+            },
+            {
+                "type": "range",
+                "id": "padding_top",
+                "label": "Padding Top",
+                "min": 0,
+                "max": 120,
+                "step": 4,
+                "unit": "px",
+                "default": 40
+            },
+            {
+                "type": "range",
+                "id": "padding_bottom",
+                "label": "Padding Bottom",
+                "min": 0,
+                "max": 120,
+                "step": 4,
+                "unit": "px",
+                "default": 40
+            }
+        ],
+        "max_blocks": 4,
+        "blocks": [
+            {
+                "type": "group",
+                "name": "Group",
+                "settings": [
+                    {
+                        "type": "richtext",
+                        "id": "text_title",
+                        "label": "Title"
+                    },
+                    {
+                        "type": "text",
+                        "id": "text_description",
+                        "label": "Description"
+                    }
+                ]
+            },
+        ],        
+        "presets": [
+            {
+                "name": "Makes Us Different",
+                "blocks": [
+                    { "type": "group" },
+                    { "type": "group" }
+                ]
+            }
+        ]
+    }
+{% endschema %}
