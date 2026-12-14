@@ -650,7 +650,7 @@
         "backgroundColor": "#faf8f5",
         "heading": "<h2>What Makes Us Different?</h2>",
         "leftImage": "shopify://shop_images/image_fx__37.jpg",
-        "lefSmalltImage": "shopify://shop_images/image_fx__35.jpg",
+        "leftSmallImage": "shopify://shop_images/image_fx__35.jpg",
         "padding_top": 40,
         "padding_bottom": 40
       }
