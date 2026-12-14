@@ -1002,7 +1002,7 @@
             },
             "group_RqxGk8": {
               "type": "group",
-              "name": "t:names.group",
+              "name": "Lips",
               "settings": {
                 "content_direction": "row",
                 "vertical_on_mobile": true,
@@ -1097,7 +1097,7 @@
             },
             "group_Q48yDf": {
               "type": "group",
-              "name": "t:names.group",
+              "name": "Soften",
               "settings": {
                 "content_direction": "row",
                 "vertical_on_mobile": true,
