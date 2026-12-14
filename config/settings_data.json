@@ -216,7 +216,7 @@
   },
   "platform_customizations": {
     "custom_css": [
-      ".custom-section-content .image-block image {width: 450px; height: 450px;}",
+      ".custom-section-content .image-block img {width: 450px; height: 450px;}",
       ".custom-section-content .group-block img {width: 97px; height: 97px;}"
     ]
   }
