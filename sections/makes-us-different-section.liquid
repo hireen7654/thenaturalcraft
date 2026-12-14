@@ -4,9 +4,9 @@
     background-color: {{ section.settings.backgroundColor }}
   ">
     <div class="makes-us-different__container">
-        <div class="makes-us-different__header">{{ section.settings.heading }}</div>
         <div class="makes-us-different__content">
             <div class="makes-us-different__right-content">
+                <div class="makes-us-different__header">{{ section.settings.heading }}</div>
                 {% for block in section.blocks %}
                     <div class="content-card" {{ block.shopify_attributes }}>
                         {% if block.settings.text_title != blank %}
