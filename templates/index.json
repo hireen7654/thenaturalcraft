@@ -599,6 +599,43 @@
         "background_color": "#faf8f5"
       }
     },
+    "video_review_slider_kMJEPd": {
+      "type": "video-review-slider",
+      "name": "Fans Video Reviews",
+      "settings": {
+        "heading": "Loved By Hundreds Of Raving Fans",
+        "background_color": "#faf8f5"
+      }
+    },
+    "makes_us_different_section_FJXcMn": {
+      "type": "makes-us-different-section",
+      "blocks": {
+        "group_6DGzgG": {
+          "type": "group",
+          "settings": {
+            "text_title": "<p><em>Ancestral Roots</em></p>",
+            "text_description": "Skincare before chemicals—grass-fed tallow fuses with Vitamin C and Bakuchiol for glow that defies time."
+          }
+        },
+        "group_kFet7A": {
+          "type": "group",
+          "settings": {
+            "text_title": "<p><em>Handcrafted </em>Purity</p>",
+            "text_description": "Small-batch, artisanal formulas made with the highest quality natural and organic ingredients"
+          }
+        }
+      },
+      "block_order": [
+        "group_6DGzgG",
+        "group_kFet7A"
+      ],
+      "name": "Makes Us Different",
+      "settings": {
+        "heading": "<h2>What Makes Us Different?</h2>",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
     "product_list_fa6P9H": {
       "type": "product-list",
       "blocks": {
@@ -797,14 +834,6 @@
         "padding-block-start": 48,
         "padding-block-end": 48
       }
-    },
-    "video_review_slider_kMJEPd": {
-      "type": "video-review-slider",
-      "name": "Fans Video Reviews",
-      "settings": {
-        "heading": "Loved By Hundreds Of Raving Fans",
-        "background_color": "#faf8f5"
-      }
     }
   },
   "order": [
@@ -813,6 +842,7 @@
     "skin_obsession_8PM8HJ",
     "balm_benefits_tabs_ETmhLh",
     "video_review_slider_kMJEPd",
+    "makes_us_different_section_FJXcMn",
     "product_list_fa6P9H"
   ]
 }
