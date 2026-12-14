@@ -6,18 +6,18 @@
         <div class="makes-us-different__content">
             <div class="makes-us-different__right-content">
                 <div class="makes-us-different__header">{{ section.settings.heading }}</div>
-                    {% for content in section.blocks limit: 4 %}
+                    {% for block in section.blocks limit: 4 %}
                         <div class="content-card">
-                            {% if content.text_title != blank %}
+                            {% if block.text_title != blank %}
                                 <div class="card-heading">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
                                     <path d="M20 6.21777L9 17.2178L4 12.2178" stroke="#3D3529" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
                                     </svg>
-                                    {{ content.text_title }}
+                                    {{ block.text_title }}
                                 </div>
                             {% endif %}
-                            {% if content.text_description != blank %}
-                                <p class="card-description">{{ content.text_description }}</p>
+                            {% if block.text_description != blank %}
+                                <p class="card-description">{{ block.text_description }}</p>
                             {% endif %}
                         </div>
                     {% endfor %}
