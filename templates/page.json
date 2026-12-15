@@ -157,7 +157,7 @@
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "pretty",
-                    "text_color": "#FFFFFF",
+                    "text_color": "#ffffff",
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
@@ -183,7 +183,7 @@
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "pretty",
-                    "text_color": "#FFFFFF",
+                    "text_color": "#ffffff",
                     "background": false,
                     "background_color": "#00000026",
                     "corner_radius": 0,
@@ -462,7 +462,7 @@
             "letter_spacing": "normal",
             "case": "none",
             "wrap": "pretty",
-            "text_color": "#FFFFFF",
+            "text_color": "#ffffff",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -487,7 +487,7 @@
             "letter_spacing": "normal",
             "case": "none",
             "wrap": "pretty",
-            "text_color": "#FFFFFF",
+            "text_color": "#ffffff",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -512,7 +512,7 @@
             "letter_spacing": "normal",
             "case": "none",
             "wrap": "pretty",
-            "text_color": "#FFFFFF",
+            "text_color": "#ffffff",
             "background": false,
             "background_color": "#00000026",
             "corner_radius": 0,
@@ -883,6 +883,34 @@
         "padding-block-start": 60,
         "padding-block-end": 60
       }
+    },
+    "what_we_section_TVQdAJ": {
+      "type": "what-we-section",
+      "blocks": {
+        "what_we_tJrbkC": {
+          "type": "whatWe",
+          "settings": {
+            "side": "left",
+            "text": "ZERO Artificial Colors"
+          }
+        },
+        "what_we_zppBVA": {
+          "type": "whatWe",
+          "settings": {
+            "side": "right",
+            "text": "ZERO Sulfates"
+          }
+        }
+      },
+      "block_order": [
+        "what_we_tJrbkC",
+        "what_we_zppBVA"
+      ],
+      "name": "What We Section",
+      "settings": {
+        "heading": "<h2>Clean Ingredients. Better Skin</h2>",
+        "subtext": "Unlike other moisturizers, our formulas are natural, USA handcrafted, and free from harsh chemicals."
+      }
     }
   },
   "order": [
@@ -891,6 +919,7 @@
     "section_mHEVEG",
     "hero_rgALmT",
     "section_DjeTiA",
-    "hero_yX7LjR"
+    "hero_yX7LjR",
+    "what_we_section_TVQdAJ"
   ]
 }
