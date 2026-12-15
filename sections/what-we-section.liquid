@@ -9,7 +9,7 @@
                 <div class="whatWe-panel__left">
                     {% for block in section.blocks %}
                     {% if block.settings.side == 'left' %}
-                        <details
+                        <div
                             class="whatWe-text-wrapper"
                             {{ block.shopify_attributes }}
                             >
@@ -19,14 +19,14 @@
                                 {{ block.settings.text }}
                                 </div>
                             {% endif %}
-                        </details>
+                        </div>
                     {% endif %}
                     {% endfor %}
                 </div>
                 <div class="whatWe-panel__right">
                     {% for block in section.blocks %}
                     {% if block.settings.side == 'right' %}
-                        <details
+                        <div
                             class="whatWe-text-wrapper"
                             {{ block.shopify_attributes }}
                             >
@@ -36,7 +36,7 @@
                                 {{ block.settings.text }}
                                 </div>
                             {% endif %}
-                        </details>
+                        </div>
                     {% endif %}
                     {% endfor %}
                 </div>
