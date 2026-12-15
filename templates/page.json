@@ -894,17 +894,49 @@
             "text": "ZERO Artificial Colors"
           }
         },
+        "what_we_mEy8m7": {
+          "type": "whatWe",
+          "settings": {
+            "side": "left",
+            "text": "ZERO harsh Chemicals"
+          }
+        },
+        "what_we_jzw4BK": {
+          "type": "whatWe",
+          "settings": {
+            "side": "left",
+            "text": "ZERO Fragrance"
+          }
+        },
         "what_we_zppBVA": {
           "type": "whatWe",
           "settings": {
             "side": "right",
             "text": "ZERO Sulfates"
           }
+        },
+        "what_we_tkrMhV": {
+          "type": "whatWe",
+          "settings": {
+            "side": "right",
+            "text": "ZERO Parabens"
+          }
+        },
+        "what_we_tEjwQB": {
+          "type": "whatWe",
+          "settings": {
+            "side": "right",
+            "text": "ZERO Silicones"
+          }
         }
       },
       "block_order": [
         "what_we_tJrbkC",
-        "what_we_zppBVA"
+        "what_we_mEy8m7",
+        "what_we_jzw4BK",
+        "what_we_zppBVA",
+        "what_we_tkrMhV",
+        "what_we_tEjwQB"
       ],
       "name": "What We Section",
       "settings": {
