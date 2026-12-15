@@ -343,7 +343,7 @@
         "social_links_Bai63K": {
           "type": "social-links",
           "settings": {
-            "icon_color": "",
+            "icon_color": "#FFFFFF",
             "facebook_url": "https://www.facebook.com/",
             "instagram_url": "https://www.instagram.com/",
             "youtube_url": "https://www.youtube.com/",
@@ -387,7 +387,7 @@
           "type": "footer-copyright",
           "settings": {
             "show_powered_by": true,
-            "text_color": "",
+            "text_color": "#FFFFFF",
             "font_size": "0.75rem",
             "case": "none"
           },
@@ -396,7 +396,7 @@
         "footer_policy_list_VCdnpa": {
           "type": "footer-policy-list",
           "settings": {
-            "text_color": "",
+            "text_color": "#FFFFFF",
             "font_size": "0.75rem",
             "case": "none"
           },
@@ -443,7 +443,7 @@
         "divider_thickness": 1,
         "divider_color": "{{ settings.color_palette.color2 }}",
         "padding-block-start": 20,
-        "padding-block-end": 48
+        "padding-block-end": 0
       }
     }
   },
