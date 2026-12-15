@@ -348,7 +348,7 @@
         "group_H6VpwJ"
       ],
       "custom_css": [
-        "footer {background: linear-gradient(180deg, #BA7D70 -64.35%, #3A241F 120.17%);}"
+        ".section-wrapper {background: linear-gradient(180deg, #ba7d70 -64.35%, #3a241f 120.17%); color: #fff;}"
       ],
       "name": "t:names.footer",
       "settings": {
