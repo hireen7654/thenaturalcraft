@@ -5,6 +5,7 @@
                 {{  section.settings.heading }}
                <p>{{ section.settings.subtext }}</p>
             </div>
+            <div class="what-we-right-content"></div>
         </div>
     </div>
 </div>
@@ -24,9 +25,19 @@
             "label": "Sub-Text"
         }
     ],
+    "blocks": [
+        {
+            "type": "group",
+            "name": "Group"
+        }
+    ],
     "presets": [
         {
-            "name": "What We Section"
+            "name": "What We Section",
+            "blocks": [
+                { "type": "group" },
+                { "type": "group" }
+            ]
         }
     ]
 }
