@@ -136,7 +136,7 @@
               "settings": {
                 "text": "<p>✅ <strong>FREE U.S. Shipping on Orders $39+</strong>&nbsp;</p><p>✅ <strong>Standard Shipping (Orders Under $39): $4.90</strong>&nbsp;</p><p>✅&nbsp;<strong>Rush Shipping Any Order : $9.90</strong>&nbsp;</p><p>✅ <strong>Processing Time:</strong> Orders ship within <strong>1-2 business days</strong></p>",
                 "width": "fit-content",
-                "max_width": "normal",
+                "max_width": "none",
                 "alignment": "left",
                 "type_preset": "rte",
                 "font": "var(--font-body--family)",
@@ -234,7 +234,7 @@
               "settings": {
                 "text": "<p>📍 <strong>Standard Shipping (U.S.)</strong> – <strong>4-5&nbsp;business days</strong>&nbsp;</p><p>📍 <strong>Rush Shipping (U.S.)</strong> – <strong>2-3 business days</strong>&nbsp;</p><p>📍 <strong>International Shipping</strong> – Not available at this time<br/><br/></p>",
                 "width": "fit-content",
-                "max_width": "normal",
+                "max_width": "none",
                 "alignment": "left",
                 "type_preset": "rte",
                 "font": "var(--font-body--family)",
@@ -332,7 +332,7 @@
               "settings": {
                 "text": "<p>Once your order ships, you’ll receive a confirmation email with a <strong>tracking number</strong> so you can follow your package every step of the way.</p>",
                 "width": "fit-content",
-                "max_width": "normal",
+                "max_width": "none",
                 "alignment": "left",
                 "type_preset": "rte",
                 "font": "var(--font-body--family)",
@@ -428,7 +428,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>If you have any questions about your order or shipping, <a href=\"https://thenaturalcraft.com/pages/contact\" title=\"Support\">reach out to our support team</a> at anytime. We’re happy to help!</p>",
+                "text": "<p>If you have any questions about your order or shipping, <a href=\"/pages/contact\" title=\"Contact\">reach out to our support team</a> at anytime. We’re happy to help!</p>",
                 "width": "fit-content",
                 "max_width": "none",
                 "alignment": "left",
@@ -470,7 +470,7 @@
         "gap": 32,
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 40,
-        "padding-block-end": 0
+        "padding-block-end": 40
       }
     }
   },
