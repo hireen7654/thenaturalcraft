@@ -65,7 +65,7 @@
                 "accordion_icon": "caret",
                 "accordion_dividers": false,
                 "background_color": "",
-                "text_color": "",
+                "text_color": "#FFFFFF",
                 "heading_preset": "h3",
                 "link_preset": "paragraph",
                 "padding-block-start": 0,
@@ -131,7 +131,7 @@
                 "accordion_icon": "caret",
                 "accordion_dividers": false,
                 "background_color": "",
-                "text_color": "",
+                "text_color": "#FFFFFF",
                 "heading_preset": "h3",
                 "link_preset": "paragraph",
                 "padding-block-start": 0,
@@ -197,7 +197,7 @@
                 "accordion_icon": "caret",
                 "accordion_dividers": false,
                 "background_color": "",
-                "text_color": "",
+                "text_color": "#FFFFFF",
                 "heading_preset": "h3",
                 "link_preset": "paragraph",
                 "padding-block-start": 0,
@@ -254,7 +254,7 @@
             "text_LWt8Pz": {
               "type": "text",
               "settings": {
-                "text": "<h2>Join our email list</h2>",
+                "text": "<p><em><strong>Subscribe to our newsletter</strong></em></p>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
@@ -265,7 +265,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
-                "text_color": "",
+                "text_color": "#FFFFFF",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -279,7 +279,7 @@
             "text_f9CFLH": {
               "type": "text",
               "settings": {
-                "text": "<p>Get exclusive deals and early access to new products.</p>",
+                "text": "<p>Join our newsletter to receive exclusive offers, skincare tips, and the latest updates on new products.</p>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
@@ -290,7 +290,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
-                "text_color": "",
+                "text_color": "#FFFFFF",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -353,7 +353,7 @@
       "name": "t:names.footer",
       "settings": {
         "section_width": "page-width",
-        "gap": 20,
+        "gap": 0,
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 30,
         "padding-block-end": 30
