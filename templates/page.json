@@ -57,9 +57,18 @@
         "padding-block-start": 40,
         "padding-block-end": 80
       }
+    },
+    "video_review_slider_kQTxMt": {
+      "type": "video-review-slider",
+      "name": "Fans Video Reviews",
+      "settings": {
+        "heading": "Loved By Hundreds Of Raving Fans",
+        "background_color": "#faf8f5"
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "video_review_slider_kQTxMt"
   ]
 }
