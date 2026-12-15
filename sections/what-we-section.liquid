@@ -6,16 +6,16 @@
                <p>{{ section.settings.subtext }}</p>
             </div>
             <div class="what-we-right-content">
-                <div class="balm-panel__left">
+                <div class="whatWe-panel__left">
                     {% for block in section.blocks %}
                     {% if block.settings.side == 'left' %}
                         <details
-                            class="balm-accordion"
+                            class="whatWe-text-wrapper"
                             {{ block.shopify_attributes }}
                             >
                             {% if block.settings.text != blank %}
                                 <img src="https://cdn.shopify.com/s/files/1/0607/8758/9252/files/cross.png?v=1737621562" class="image" width="24px" height="24px">
-                                <div class="balm-accordion__content">
+                                <div class="whatWe-text__content">
                                 {{ block.settings.text }}
                                 </div>
                             {% endif %}
@@ -23,16 +23,16 @@
                     {% endif %}
                     {% endfor %}
                 </div>
-                <div class="balm-panel__right">
+                <div class="whatWe-panel__right">
                     {% for block in section.blocks %}
                     {% if block.settings.side == 'right' %}
                         <details
-                            class="balm-accordion"
+                            class="whatWe-text-wrapper"
                             {{ block.shopify_attributes }}
                             >
                             {% if block.settings.text != blank %}
                                 <img src="https://cdn.shopify.com/s/files/1/0607/8758/9252/files/cross.png?v=1737621562" class="image" width="24px" height="24px">
-                                <div class="balm-accordion__content">
+                                <div class="whatWe-text__content">
                                 {{ block.settings.text }}
                                 </div>
                             {% endif %}
@@ -44,6 +44,31 @@
         </div>
     </div>
 </div>
+
+<style>
+    .what-we-section .what-we-content-container {
+        padding: 40px
+    }
+    .what-we-section .what-we-content {
+        display: flex;
+        background: #D4C7B6;
+        border-radius: 10px;
+        padding: 5% 4%;
+    }
+    .what-we-content .what-we-left-content {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .what-we-content .what-we-left-content p {
+        margin: 0;
+    }
+    .what-we-content .what-we-right-content {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px 20px;
+    }
+</style>
 
 {% schema %}
 {
