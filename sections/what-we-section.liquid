@@ -5,7 +5,9 @@
                 {{  section.settings.heading }}
                <p>{{ section.settings.subtext }}</p>
             </div>
-            <div class="what-we-right-content"></div>
+            <div class="what-we-right-content">
+
+            </div>
         </div>
     </div>
 </div>
@@ -27,16 +29,38 @@
     ],
     "blocks": [
         {
-            "type": "group",
-            "name": "Group"
+            "type": "benifit",
+            "name": "Block",
+            "settings": [
+                {
+                    "type": "select",
+                    "id": "side",
+                    "label": "Right Content",
+                    "options": [
+                        {
+                            "value": "left",
+                            "label": "left side"
+                        },
+                        {
+                            "value": "right",
+                            "label": "right side"
+                        }
+                    ],
+                    "default": "left"
+                },
+                {
+                    "type": "text",
+                    "id": "text",
+                    "label" : "Text"
+                }
+            ]
         }
     ],
     "presets": [
         {
             "name": "What We Section",
             "blocks": [
-                { "type": "group" },
-                { "type": "group" }
+                { "type": "benifit" },
             ]
         }
     ]
