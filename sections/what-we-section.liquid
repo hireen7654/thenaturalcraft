@@ -1,0 +1,33 @@
+<div class="what-we-section section-{{ section.id }}">
+    <div class="what-we-content-container">
+        <div class="what-we-content">
+            <div class="what-we-left-content">
+                {{  section.settings.heading }}
+               <p>{{ section.settings.subtext }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% schema %}
+{
+    "name": "What We Section",
+    "settings": [
+        {
+            "type": "richtext",
+            "id": "heading",
+            "label": "Heading"
+        },
+        {
+            "type": "text",
+            "id": "subtext",
+            "label": "Sub-Text"
+        }
+    ],
+    "presets": [
+        {
+            "name": "What We Section"
+        }
+    ]
+}
+{% endschema %}
