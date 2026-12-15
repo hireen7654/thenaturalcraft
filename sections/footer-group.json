@@ -339,13 +339,34 @@
             "text_f9CFLH",
             "email_signup_qcVtJy"
           ]
+        },
+        "social_links_Bai63K": {
+          "type": "social-links",
+          "settings": {
+            "icon_color": "",
+            "facebook_url": "https://www.facebook.com/",
+            "instagram_url": "https://www.instagram.com/",
+            "youtube_url": "https://www.youtube.com/",
+            "tiktok_url": "https://www.tiktok.com/",
+            "twitter_url": "https://x.com/",
+            "threads_url": "",
+            "linkedin_url": "",
+            "bluesky_url": "",
+            "snapchat_url": "",
+            "pinterest_url": "",
+            "tumblr_url": "",
+            "vimeo_url": "",
+            "custom_url": ""
+          },
+          "blocks": {}
         }
       },
       "block_order": [
         "group_qQ9PKD",
         "group_zejCNi",
         "group_V69JkB",
-        "group_H6VpwJ"
+        "group_H6VpwJ",
+        "social_links_Bai63K"
       ],
       "custom_css": [
         ".section-wrapper {background: linear-gradient(180deg, #ba7d70 -64.35%, #3a241f 120.17%); color: #fff;}"
@@ -381,26 +402,6 @@
           },
           "blocks": {}
         },
-        "social_links_Ew63Kq": {
-          "type": "social-links",
-          "settings": {
-            "icon_color": "",
-            "facebook_url": "https://www.facebook.com/",
-            "instagram_url": "https://www.instagram.com/",
-            "youtube_url": "https://www.youtube.com/",
-            "tiktok_url": "https://www.tiktok.com/",
-            "twitter_url": "https://x.com/",
-            "threads_url": "",
-            "linkedin_url": "",
-            "bluesky_url": "",
-            "snapchat_url": "",
-            "pinterest_url": "",
-            "tumblr_url": "",
-            "vimeo_url": "",
-            "custom_url": ""
-          },
-          "blocks": {}
-        },
         "image_TeHnYF": {
           "type": "image",
           "name": "t:names.image",
@@ -429,7 +430,6 @@
       "block_order": [
         "footer_copyright_jweRK8",
         "footer_policy_list_VCdnpa",
-        "social_links_Ew63Kq",
         "image_TeHnYF"
       ],
       "custom_css": [
