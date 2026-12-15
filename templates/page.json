@@ -684,7 +684,7 @@
             "text_gtDCae": {
               "type": "text",
               "settings": {
-                "text": "<ul><li>Blend nature’s finest ingredients with science-backed actives</li><li>Create deeply nourishing, transformative skincare for all skin types</li><li>Stay committed to sustainability, transparency, and quality</li></ul>",
+                "text": "<p>✔️ Blend nature’s finest ingredients with science-backed actives</p><p>✔️&nbsp;Create deeply nourishing, transformative skincare for all skin types</p><p>✔️&nbsp;Stay committed to sustainability, transparency, and quality</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
