@@ -6,7 +6,40 @@
                <p>{{ section.settings.subtext }}</p>
             </div>
             <div class="what-we-right-content">
-
+                <div class="balm-panel__left">
+                    {% for block in section.blocks %}
+                    {% if block.settings.side == 'left' %}
+                        <details
+                            class="balm-accordion"
+                            {{ block.shopify_attributes }}
+                            >
+                            {% if block.settings.text != blank %}
+                                <img src="https://cdn.shopify.com/s/files/1/0607/8758/9252/files/cross.png?v=1737621562" class="image" width="24px" height="24px">
+                                <div class="balm-accordion__content">
+                                {{ block.settings.text }}
+                                </div>
+                            {% endif %}
+                        </details>
+                    {% endif %}
+                    {% endfor %}
+                </div>
+                <div class="balm-panel__right">
+                    {% for block in section.blocks %}
+                    {% if block.settings.side == 'right' %}
+                        <details
+                            class="balm-accordion"
+                            {{ block.shopify_attributes }}
+                            >
+                            {% if block.settings.text != blank %}
+                                <img src="https://cdn.shopify.com/s/files/1/0607/8758/9252/files/cross.png?v=1737621562" class="image" width="24px" height="24px">
+                                <div class="balm-accordion__content">
+                                {{ block.settings.text }}
+                                </div>
+                            {% endif %}
+                        </details>
+                    {% endif %}
+                    {% endfor %}
+                </div>
             </div>
         </div>
     </div>
