@@ -419,7 +419,7 @@
             "border_opacity": 100,
             "border_color": "",
             "border_radius": 0,
-            "padding-block-start": 0,
+            "padding-block-start": 22,
             "padding-block-end": 0,
             "padding-inline-start": 0,
             "padding-inline-end": 0
@@ -438,9 +438,9 @@
       "name": "t:names.utilities",
       "settings": {
         "section_width": "full-width",
-        "gap": 24,
+        "gap": 0,
         "background_color": "{{ settings.color_palette.background }}",
-        "divider_thickness": 1,
+        "divider_thickness": 0,
         "divider_color": "{{ settings.color_palette.color2 }}",
         "padding-block-start": 20,
         "padding-block-end": 0
