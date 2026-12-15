@@ -65,7 +65,7 @@
                 "accordion_icon": "caret",
                 "accordion_dividers": false,
                 "background_color": "",
-                "text_color": "#FFFFFF",
+                "text_color": "#ffffff",
                 "heading_preset": "h3",
                 "link_preset": "paragraph",
                 "padding-block-start": 0,
@@ -131,7 +131,7 @@
                 "accordion_icon": "caret",
                 "accordion_dividers": false,
                 "background_color": "",
-                "text_color": "#FFFFFF",
+                "text_color": "#ffffff",
                 "heading_preset": "h3",
                 "link_preset": "paragraph",
                 "padding-block-start": 0,
@@ -197,7 +197,7 @@
                 "accordion_icon": "caret",
                 "accordion_dividers": false,
                 "background_color": "",
-                "text_color": "#FFFFFF",
+                "text_color": "#ffffff",
                 "heading_preset": "h3",
                 "link_preset": "paragraph",
                 "padding-block-start": 0,
@@ -265,7 +265,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
-                "text_color": "#FFFFFF",
+                "text_color": "#ffffff",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -290,7 +290,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
-                "text_color": "#FFFFFF",
+                "text_color": "#ffffff",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -400,16 +400,44 @@
             "custom_url": ""
           },
           "blocks": {}
+        },
+        "image_TeHnYF": {
+          "type": "image",
+          "name": "t:names.image",
+          "settings": {
+            "image": "shopify://shop_images/Nature_s_Luxury_Just_for_You.png",
+            "link": "",
+            "image_ratio": "adapt",
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fill",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
         }
       },
       "block_order": [
         "footer_copyright_jweRK8",
         "footer_policy_list_VCdnpa",
-        "social_links_Ew63Kq"
+        "social_links_Ew63Kq",
+        "image_TeHnYF"
+      ],
+      "custom_css": [
+        ".section:has(.utilities) {background: linear-gradient(180deg, #ba7d70 -64.35%, #3a241f 120.17%);}"
       ],
       "name": "t:names.utilities",
       "settings": {
-        "section_width": "page-width",
+        "section_width": "full-width",
         "gap": 24,
         "background_color": "{{ settings.color_palette.background }}",
         "divider_thickness": 1,
