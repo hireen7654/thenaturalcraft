@@ -70,7 +70,7 @@
             "custom_width_mobile": 100,
             "height": "fit",
             "details_position": "flex-start",
-            "gap": 28,
+            "gap": 8,
             "sticky_details_desktop": true,
             "background_media": "none",
             "background_color": "",
@@ -92,6 +92,14 @@
               "name": "t:names.custom_liquid",
               "settings": {
                 "custom_liquid": "<!-- UNIVERSAL CUSTOMER RATING -->\n\n<div class=\"universal-rating\">\n  <div class=\"universal-rating-stars\" aria-label=\"5 stars\">\n    ★★★★★\n  </div>\n\n  <span class=\"universal-rating-score\">4.9</span>\n  <span class=\"universal-rating-divider\">|</span>\n  <span class=\"universal-rating-customers\">\n    10,000+ Happy Customers\n  </span>\n</div>\n\n<style>\n  /* MAIN CONTAINER */\n  .universal-rating {\n    display: flex;\n    align-items: center;\n    flex-wrap: wrap;\n    gap: 7px;\n    width: 100%;\n    margin: 0;\n    padding: 0 0 6px;\n    font-family: inherit;\n    line-height: 1.2;\n  }\n\n  /* GOLD STARS */\n  .universal-rating-stars {\n    color: #FFB800;\n    font-size: 13px;\n    letter-spacing: 1px;\n    white-space: nowrap;\n    line-height: 1;\n  }\n\n  /* RATING NUMBER */\n  .universal-rating-score {\n    color: #222222;\n    font-size: 13px;\n    font-weight: 700;\n  }\n\n  /* DIVIDER */\n  .universal-rating-divider {\n    color: #BBBBBB;\n    font-size: 13px;\n  }\n\n  /* CUSTOMER COUNT */\n  .universal-rating-customers {\n    color: #555555;\n    font-size: 13px;\n    font-weight: 400;\n  }\n\n  /* MOBILE */\n  @media screen and (max-width: 749px) {\n    .universal-rating {\n      gap: 5px;\n    }\n\n    .universal-rating-stars {\n      font-size: 12px;\n      letter-spacing: 0.5px;\n    }\n\n    .universal-rating-score,\n    .universal-rating-divider,\n    .universal-rating-customers {\n      font-size: 12px;\n    }\n  }\n</style>"
+              },
+              "blocks": {}
+            },
+            "custom_liquid_URTFTF": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<div class=\"nc-brand\">\n    <svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\">\n      <path d=\"M17.5 4.5a11.5 11.5 0 1 0 10 17.2A9.2 9.2 0 0 1 17.5 4.5z\" fill=\"#b8923a\"></path>\n      <path d=\"M25 5l.9 2.4 2.4.9-2.4.9L25 11.6l-.9-2.4-2.4-.9 2.4-.9z\" fill=\"#b8923a\"></path>\n      <path d=\"M29 12l.6 1.5 1.5.6-1.5.6L29 16.2l-.6-1.5-1.5-.6 1.5-.6z\" fill=\"#b8923a\"></path>\n    </svg>\n    <span>Hand-Crafted</span>\n    <span class=\"nc-divider\" aria-hidden=\"true\"></span>\n    <span class=\"nc-claim\"><b>98%</b> Naturally Derived</span>\n  </div>\n<style>\n.nc-brand {\n    display: flex;\n    align-items: center;\n    flex-wrap: nowrap;\n    gap: 10px;\n    margin: 0 0 8px;\n    color: #8a6a24;\n    font-size: 17px;\n    font-weight: 400;\n    letter-spacing: 0.1em;\n    white-space: nowrap;\n}\n.nc-brand svg {\n    width: 24px;\n    height: 24px;\n    flex: none;\n}\n.nc-brand .nc-divider {\n    flex: none;\n    width: 1px;\n    height: 16px;\n    background: rgba(184, 146, 58, 0.6);\n}\n.nc-brand .nc-claim {\n    flex: none;\n    color: #5a5246;\n    font-size: 12.5px;\n    font-weight: 500;\n    letter-spacing: 0.14em;\n    text-transform: uppercase;\n    white-space: nowrap;\n}\n</style>"
               },
               "blocks": {}
             },
@@ -314,6 +322,7 @@
           },
           "block_order": [
             "custom_liquid_LncKK9",
+            "custom_liquid_URTFTF",
             "group_icgrde",
             "divider_VJhene",
             "variant_picker_R3rGDr",
