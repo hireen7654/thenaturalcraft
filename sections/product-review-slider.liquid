@@ -1,8 +1,41 @@
-<div class="product-review-slider review-slider-{{ section.id }}"></div>
+{% liquid
+  assign reviews = shop.metaobjects.dream_balm_review.values
+%}
+
+
+<div class="product-review-slider review-slider-{{ section.id }}">
+    <div class="review-slider-container">
+        <div class="review-slider-content">
+            <div class="review-header">{{ section.settings.heading }}</div>
+
+                <div class="fans-video-carousel owl-carousel owl-theme">
+
+                    {% for item in reviews %}
+
+                    {% liquid
+                        assign reviewImage = item.image.value
+                        assign author = item.author.value
+                        assign reviewStar = item.review_star.value
+                        assign reviewText = item.review_text.value
+                        assign product = item.product
+                    %}
+                    {% endfor %}
+
+                </div>
+        </div>
+    </div>
+</div>
 
 {% schema %}
 {
     "name": "Product Review Slider",
+    "settings": [
+        {
+            "type": "richtext",
+            "id": "heading",
+            "label": "Header Text"
+        }   
+    ],
     "presets": [
         {
             "name": "Product Review Slider"
