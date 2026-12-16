@@ -211,7 +211,7 @@
                     "case": "none",
                     "text_color": "",
                     "padding-block-start": 4,
-                    "padding-block-end": 18,
+                    "padding-block-end": 0,
                     "padding-inline-start": 0,
                     "padding-inline-end": 0
                   },
@@ -241,14 +241,13 @@
             "divider_JFKxkg": {
               "type": "_divider",
               "name": "t:names.divider",
-              "disabled": true,
               "settings": {
                 "thickness": 2,
                 "corner_radius": "square",
                 "divider_color": "#b8923a",
                 "width_percent": 20,
-                "padding-block-start": 0,
-                "padding-block-end": 0
+                "padding-block-start": 12,
+                "padding-block-end": 12
               },
               "blocks": {}
             },
