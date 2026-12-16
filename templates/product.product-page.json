@@ -201,7 +201,7 @@
                   "settings": {
                     "thickness": 2,
                     "corner_radius": "square",
-                    "divider_color": "#B8923A",
+                    "divider_color": "#b8923a",
                     "width_percent": 20,
                     "padding-block-start": 0,
                     "padding-block-end": 0
@@ -253,6 +253,7 @@
             },
             "variant_picker_R3rGDr": {
               "type": "variant-picker",
+              "disabled": true,
               "settings": {
                 "variant_style": "buttons",
                 "show_swatches": false,
