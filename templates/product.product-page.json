@@ -195,26 +195,13 @@
                   },
                   "blocks": {}
                 },
-                "divider_URWJjk": {
-                  "type": "_divider",
-                  "name": "t:names.divider",
-                  "settings": {
-                    "thickness": 2,
-                    "corner_radius": "square",
-                    "divider_color": "#b8923a",
-                    "width_percent": 20,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0
-                  },
-                  "blocks": {}
-                },
                 "price_tVjtKg": {
                   "type": "price",
                   "settings": {
                     "show_sale_price_first": true,
                     "show_installments": false,
                     "show_tax_info": false,
-                    "type_preset": "paragraph",
+                    "type_preset": "h4",
                     "width": "100%",
                     "alignment": "left",
                     "font": "var(--font-body--family)",
@@ -224,7 +211,7 @@
                     "case": "none",
                     "text_color": "",
                     "padding-block-start": 4,
-                    "padding-block-end": 0,
+                    "padding-block-end": 18,
                     "padding-inline-start": 0,
                     "padding-inline-end": 0
                   },
@@ -234,26 +221,32 @@
               "block_order": [
                 "text_xrnftG",
                 "text_DVhbAU",
-                "divider_URWJjk",
                 "price_tVjtKg"
               ]
-            },
-            "custom_liquid_U8enB8": {
-              "type": "custom-liquid",
-              "name": "t:names.custom_liquid",
-              "settings": {
-                "custom_liquid": "<div class=\"box-info-wrapper\">\n    <div class=\"info-boxes\">\n        <div class=\"info-box\"><strong>Melts It All</strong><span>makeup &amp; sunscreen</span></div>\n        <div class=\"info-box\"><strong>Zero Residue</strong><span>no wash cloth needed</span></div>\n        <div class=\"info-box\"><strong>Extra Gentle</strong><span>around the eyes</span></div>\n    </div>\n</div>\n<style>\n    .box-info-wrapper .info-boxes {\n        display: flex;\n        align-items: center;\n        gap: 8px;\n    }\n    .box-info-wrapper .info-boxes .info-box {\n        padding: 9px 8px 10px;\n        background: #fbf6ea;\n        border: 1px solid rgba(138, 106, 36, 0.35);\n        border-radius: 6px;\n        text-align: center;\n    }\n    .box-info-wrapper .info-boxes strong {\n        display: block;\n        margin: 0 0 2px;\n        font-family: \"Marcellus\", \"Optima\", \"Palatino Linotype\", serif;\n        font-weight: 400;\n        font-size: 21px;\n        line-height: 1.15;\n        color: #8a6a24;\n    }\n    .box-info-wrapper .info-boxes span {\n        display: block;\n        font-size: 14px;\n        line-height: 1.25;\n        color: #3a3326;\n    }\n</style>"
-              },
-              "blocks": {}
             },
             "divider_VJhene": {
               "type": "_divider",
               "name": "t:names.divider",
+              "disabled": true,
               "settings": {
                 "thickness": 1,
                 "corner_radius": "square",
                 "divider_color": "{{ settings.color_palette.color2 }}",
                 "width_percent": 100,
+                "padding-block-start": 0,
+                "padding-block-end": 0
+              },
+              "blocks": {}
+            },
+            "divider_JFKxkg": {
+              "type": "_divider",
+              "name": "t:names.divider",
+              "disabled": true,
+              "settings": {
+                "thickness": 2,
+                "corner_radius": "square",
+                "divider_color": "#b8923a",
+                "width_percent": 20,
                 "padding-block-start": 0,
                 "padding-block-end": 0
               },
@@ -305,7 +298,7 @@
                 "border_width": 1,
                 "border_radius": 0,
                 "padding-block-start": 0,
-                "padding-block-end": 0,
+                "padding-block-end": 18,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
@@ -336,6 +329,7 @@
                 },
                 "accelerated-checkout": {
                   "type": "accelerated-checkout",
+                  "disabled": true,
                   "static": true,
                   "settings": {},
                   "blocks": {}
@@ -363,9 +357,17 @@
                 "background_color": "#00000026",
                 "corner_radius": 0,
                 "padding-block-start": 0,
-                "padding-block-end": 0,
+                "padding-block-end": 18,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "custom_liquid_ziRjMq": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<div class=\"box-info-wrapper\">\n    <div class=\"info-boxes\">\n        <div class=\"info-box\"><strong>Melts It All</strong><span>makeup &amp; sunscreen</span></div>\n        <div class=\"info-box\"><strong>Zero Residue</strong><span>no wash cloth needed</span></div>\n        <div class=\"info-box\"><strong>Extra Gentle</strong><span>around the eyes</span></div>\n    </div>\n</div>\n<style>\n    .box-info-wrapper .info-boxes {\n        display: flex;\n        align-items: center;\n        gap: 8px;\n    }\n    .box-info-wrapper .info-boxes .info-box {\n        padding: 9px 8px 10px;\n        background: #fbf6ea;\n        border: 1px solid rgba(138, 106, 36, 0.35);\n        border-radius: 6px;\n        text-align: center;\n    }\n    .box-info-wrapper .info-boxes strong {\n        display: block;\n        margin: 0 0 2px;\n        font-family: \"Marcellus\", \"Optima\", \"Palatino Linotype\", serif;\n        font-weight: 400;\n        font-size: 21px;\n        line-height: 1.15;\n        color: #8a6a24;\n    }\n    .box-info-wrapper .info-boxes span {\n        display: block;\n        font-size: 14px;\n        line-height: 1.25;\n        color: #3a3326;\n    }\n</style>"
               },
               "blocks": {}
             }
@@ -374,11 +376,12 @@
             "custom_liquid_LncKK9",
             "custom_liquid_URTFTF",
             "group_icgrde",
-            "custom_liquid_U8enB8",
             "divider_VJhene",
+            "divider_JFKxkg",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",
-            "text_aEtTtq"
+            "text_aEtTtq",
+            "custom_liquid_ziRjMq"
           ]
         }
       },
