@@ -375,6 +375,191 @@
               "name": "Product Sbscription",
               "settings": {},
               "blocks": {}
+            },
+            "accordion_jq6nfy": {
+              "type": "accordion",
+              "name": "t:names.accordion",
+              "settings": {
+                "icon": "caret",
+                "dividers": true,
+                "divider_color": "",
+                "type_preset": "h6",
+                "background_color": "",
+                "text_color": "",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 14,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "accordion_row_aPzFDN": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Why Women Are Obsessed 💛",
+                    "open_by_default": true,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_mGHVHJ": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h4><strong>Your Skin’s New Obsession 💛</strong></h4><p>✔️ <strong>Instant Glow & Firmness</strong> – Fades fine lines & brightens complexion<br/><br/>✔️ <strong>24-Hour Hydration</strong> – Say goodbye to dry, dull skin<br/><br/>✔️ <strong>98% Natural</strong> – No toxins, only the best ingredients<br/><br/>✔️ <strong>All-in-One Balm</strong> – Face, lips, hands, neck—one jar does it all</p><p>💬 <strong>\"This is my glow-up in a jar! Hydrates all day, smells like a dream, and my skin’s never looked healthier. I’m hooked!\"</strong> – Bree S. ⭐⭐⭐⭐⭐</p><p>✨ <strong>Dull, dry skin? Not anymore.</strong> Youthful Glow Balm is your <strong>daily ritual for lasting hydration, firm skin, and a silky-smooth glow.</strong> Unlike conventional moisturizers, this <strong>bioavailable formula mimics your skin’s natural barrier</strong>—delivering deep nourishment in every use.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_mGHVHJ"
+                  ]
+                },
+                "accordion_row_hG633d": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "What's Inside? 🌿",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_iRJtTN": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>💛 <strong>Grass-Fed Tallow</strong> – Deeply nourishes, mimicking skin’s natural oils<br/>🍊 <strong>Vitamin C (THD Ascorbate)</strong> – Brightens, firms & protects<br/>🌿 <strong>Bakuchiol (Botanical Retinol)</strong> – Smooths fine lines & boosts elasticity<br/>🧡 <strong>Astaxanthin & Buriti Oil</strong> – Ultimate antioxidants for youthful radiance<br/>💦 <strong>Olive Squalane & Jojoba Oil</strong> – Hydrates without greasiness</p><p>✔ <strong>98% Natural | 20% Organic</strong><br/>✔ <strong>Handcrafted in California</strong></p><p><strong>All</strong> <strong>Ingredients:</strong> Grass-Fed Tallow, Raw Mango Butter*, Jojoba Oil*, Olive Squalane, Coconut Fruit Extract, Beeswax*, Arrowroot*, Rosehip Oil*, THD Vitamin C (Tetrahexyldecyl Ascorbate), Blood Orange Oil, Lavender Oil, Star Anise Oil, Buriti Oil, Bakuchiol, Astaxanthin, Vitamin E (natural)</p><p><em>*Ingredient from organic farming</em></p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_iRJtTN"
+                  ]
+                },
+                "accordion_row_zyn6mx": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Lavender Citrus Bliss 🌸",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_mVMjHz": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>🌸 Indulge in a spa-like experience. Breathe in the uplifting notes of sun-ripened Blood Orange and calming Lavender—fresh, bright, and utterly intoxicating.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_mVMjHz"
+                  ]
+                },
+                "accordion_row_AxkwxX": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "How To Use",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_4zVLya": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h4><strong>A Luxurious Ritual for Radiant Skin</strong> ✨</h4><p>🌞 <strong>Morning Glow:</strong> Apply a light layer for a dewy, radiant base before makeup.</p><p>🌙 <strong>Nighttime Nourishment:</strong> Massage a thicker layer into skin <strong>30 minutes before bed</strong> for deep hydration.</p><p>💋 <strong>Multi-Use Magic:</strong> Use on <strong>lips, neck, hands, or anywhere needing extra care</strong>.</p><p>🛍 <strong>[GET YOUR GLOW NOW]</strong> <em>(Your Skin Will Thank You!)</em></p><p>Note: It's advisable to conduct a patch test when trying new skincare products to ensure compatibility with your skin.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_4zVLya"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_aPzFDN",
+                "accordion_row_hG633d",
+                "accordion_row_zyn6mx",
+                "accordion_row_AxkwxX"
+              ]
             }
           },
           "block_order": [
@@ -387,7 +572,8 @@
             "text_aEtTtq",
             "buy_buttons_eYQEYi",
             "custom_liquid_ziRjMq",
-            "product_subscription_WhrQaL"
+            "product_subscription_WhrQaL",
+            "accordion_jq6nfy"
           ]
         }
       },
