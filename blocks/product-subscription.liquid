@@ -178,6 +178,31 @@
     }
 </style>
 
+<script>
+(function() {
+  document.addEventListener('DOMContentLoaded', () => {
+      // Select all .label-box elements
+      const labelBoxes = document.querySelectorAll('.label-box');
+        console.log(labelBoxes.length ,"LENGTH");
+      // Set the first radio button as checked and active
+      if (labelBoxes.length > 1) {
+          labelBoxes[0].classList.add('active');
+          labelBoxes[0].querySelector('input[type="radio"]').checked = true;          
+      }
+      // Add click event listener to each .label-box
+      labelBoxes.forEach(box => {
+          box.addEventListener('click', () => {
+              // Remove 'active' class from all .label-box elements
+              labelBoxes.forEach(item => item.classList.remove('active'));
+              // Add 'active' class to the clicked .label-box
+              box.classList.add('active');
+              // Check the radio input inside the clicked .label-box
+              box.querySelector('input[type="radio"]').checked = true;
+          });
+      });
+  });
+})();        
+</script>
 {% schema %}
 {
     "name": "Product Sbscription",
