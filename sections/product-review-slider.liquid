@@ -165,7 +165,24 @@
     .product-review-slider .review-slider-container {
         padding: 40px;
     }
-    .product-review-slider
+    .product-review-slider .owl-item {
+        padding: 22px 21px;
+        border: 1px solid #000;
+    }
+    .product-review-slider .owl-item img {
+        object-fit: cover;
+        max-height: 284px;
+        aspect-ratio: 1 / .7;
+    }
+    .product-review-slider .review-details .reviewer-rating-wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 20px 0;
+    }
+    .product-review-slider .review-details .reviewer-rating-wrapper img {
+        height: 16px;
+    }
 </style>
 
 {% schema %}
