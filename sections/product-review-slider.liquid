@@ -12,19 +12,182 @@
 
                     {% for item in reviews %}
 
-                    {% liquid
-                        assign reviewImage = item.image.value
-                        assign author = item.author.value
-                        assign reviewStar = item.review_star.value
-                        assign reviewText = item.review_text.value
-                        assign product = item.product
-                    %}
+                        {% liquid
+                            assign review_image = item.image.value
+                            assign author = item.author.value
+                            assign review_star = item.review_star.value
+                            assign review_text = item.review_text.value
+                            assign product = item.product.value
+                        %}
+                        {% assign selected_variant = product.selected_or_first_available_variant %}
+
+                        <div class="review-card">
+                            <div class="media-wrapper">
+                                {% if review_image != blank %}
+                                    {{
+                                    review_image
+                                    | image_url: width: 515
+                                    | image_tag:
+                                        loading: 'lazy',
+                                        alt: product.title
+                                    }}
+                                {% endif %}
+                            </div>
+                            <div class="review-details">
+                                <div class="reviewer-rating-wrapper">
+                                    <span>{{ author }}</span>
+                                    {% if review_star != blank %}
+                                        <span>{{
+                                            review_star
+                                            | image_url: width: 515
+                                            | image_tag:
+                                                loading: 'lazy',
+                                                alt: product.title
+                                        }}</span>
+                                    {% endif %}
+                                </div>
+                                <div class="review-text">{{ review_text }}</div>
+                                <div class="review-product-card__details">
+                                    <div class="review-product-card__title-price">
+                                        <a href="{{ product.url }}">
+                                            {% if product.image != blank %}
+                                                {{
+                                                    product.image
+                                                    | image_url: width: 515
+                                                    | image_tag:
+                                                        loading: 'lazy',
+                                                        alt: product.title
+                                                }}
+                                                {% endif %}
+                                            <h3> {{ product.title }} </h3>
+                                        </a>
+                                    </div>
+
+                                    <!-- ADD TO CART -->
+                                    <div class="review-product-card__footer">
+
+                                        {% if product.available %}
+
+                                        {% form 'product', product %}
+
+                                            <input
+                                            type="hidden"
+                                            name="id"
+                                            value="{{ selected_variant.id }}"
+                                            >
+
+                                            <button type="submit">
+                                            ADD TO CART <span>→</span>
+                                            </button>
+
+                                        {% endform %}
+
+                                        {% else %}
+
+                                        <a href="{{ product.url }}"
+                                            class="review-product-card__sold-out">
+                                            SOLD OUT <span>→</span>
+                                        </a>
+
+                                        {% endif %}
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
                     {% endfor %}
 
                 </div>
         </div>
     </div>
 </div>
+
+<script>
+(function() {
+  function initFansVideoSlider() {
+    var section = document.getElementById(
+      'FansVideo-{{ section.id }}'
+    );
+
+    if (!section || !window.jQuery ||
+        !jQuery.fn.owlCarousel) return;
+
+    var carousel = jQuery(
+      section.querySelector('.fans-video-carousel')
+    );
+
+    if (carousel.hasClass('owl-loaded')) return;
+
+    carousel.owlCarousel({
+      loop: true,
+      margin: 0,
+      nav: false,
+      dots: false,
+      autoplay: false,
+      smartSpeed: 500,
+      slideBy: 1,
+
+      responsive: {
+        0: {
+          items: 1.5
+        },
+        600: {
+          items: 3
+        },
+        1000: {
+          items: 4
+        },
+        1400: {
+          items: 4.5
+        }
+      }
+    });
+
+    // Pause videos when slider moves
+    carousel.on('changed.owl.carousel', function() {
+      section.querySelectorAll('video').forEach(function(video) {
+        video.pause();
+
+        var media = video.closest('.fans-video-media');
+        if (media) {
+          media.classList.remove('is-playing');
+        }
+
+        video.controls = false;
+      });
+    });
+  }
+
+  function waitForOwl() {
+    var attempts = 0;
+
+    var timer = setInterval(function() {
+      attempts++;
+
+      if (window.jQuery && jQuery.fn.owlCarousel) {
+        clearInterval(timer);
+        initFansVideoSlider();
+      }
+
+      if (attempts >= 50) {
+        clearInterval(timer);
+        console.warn('Owl Carousel is not available.');
+      }
+    }, 100);
+  }
+
+  waitForOwl();
+
+  document.addEventListener('shopify:section:load', function(event) {
+    if (event.target.querySelector(
+      '#FansVideo-{{ section.id }}'
+    )) {
+      waitForOwl();
+    }
+  });
+})();
+</script>
 
 {% schema %}
 {
