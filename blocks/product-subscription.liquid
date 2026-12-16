@@ -4,66 +4,66 @@
             <div class="labels-wrapper">
                 <!-- Subscription -->
                 <div class="label-box active">
-                <input type="radio" id="subscription" value="subscription" name="radio" class="radio-custom" hidden="">
-                <label class="radio-label subscription" for="subscription">
-                    <div class="radio-text-box">
-                    <div class="heading-wrapper">
-                        <div class="main-heading heading"> Glow Club: 15% Off Subscription </div>
-                    </div>
-                    </div>
-                    <div class="price-box">
+                    <input type="radio" id="subscription" value="subscription" name="radio" class="radio-custom" hidden="">
+                    <label class="radio-label subscription" for="subscription">
+                        <div class="radio-text-box">
+                        <div class="heading-wrapper">
+                            <div class="main-heading heading"> Glow Club: 15% Off Subscription </div>
+                        </div>
+                        </div>
+                        <div class="price-box">
 
-                    <div class="subsc main-price main-price-all cut-price subs_price">$32.00</div>
-                                <div class="subscribe-price main-price-all custom-price-box subs_price">$27.20</div>
+                        <div class="subsc main-price main-price-all cut-price subs_price">$32.00</div>
+                                    <div class="subscribe-price main-price-all custom-price-box subs_price">$27.20</div>
+                        </div>
+                    </label>
+                    <div class="subs_drop">
+                        <span class="dilivery-text">DELIVERY FREQUENCY</span>
                     </div>
-                </label>
-                <div class="subs_drop">
-                    <span class="dilivery-text">DELIVERY FREQUENCY</span>
-                </div>
-                <div class="subscription_container">
-                <div class="subscription_btn">
-                    
-                    <div class="icon-text">
-                        
-                    <div class="wrap">
-                    
-                    <img src="//thenaturalcraft.com/cdn/shop/files/Capa_1.png?v=1738067298" alt="icon" width="auto" height="auto">
-                    <span>Enjoy 15% off with your Glow Club membership discount.</span>    
-                    </div>
+                    <div class="subscription_container">
+                        <div class="subscription_btn">
                             
-
-
-                        
-                    <div class="wrap">
-                            <img src="//thenaturalcraft.com/cdn/shop/files/Capa_1_1.png?v=1738067324" alt="icon" width="auto" height="auto">
-                    <span>Log in to start, stop, or cancel your subscription anytime.</span>    
-                    </div>
-                        
-
+                            <div class="icon-text">
+                                
+                            <div class="wrap">
+                            
+                            <img src="//thenaturalcraft.com/cdn/shop/files/Capa_1.png?v=1738067298" alt="icon" width="auto" height="auto">
+                            <span>Enjoy 15% off with your Glow Club membership discount.</span>    
+                            </div>
                                     
-                    <div class="wrap">
-                            <img src="//thenaturalcraft.com/cdn/shop/files/Layer_1_5.png?v=1738067345" alt="icon" width="auto" height="auto">
-                    <span>Be the first to try new products before they hit the shelves.</span>    
+
+
+                                
+                            <div class="wrap">
+                                    <img src="//thenaturalcraft.com/cdn/shop/files/Capa_1_1.png?v=1738067324" alt="icon" width="auto" height="auto">
+                            <span>Log in to start, stop, or cancel your subscription anytime.</span>    
+                            </div>
+                                
+
+                                            
+                            <div class="wrap">
+                                    <img src="//thenaturalcraft.com/cdn/shop/files/Layer_1_5.png?v=1738067345" alt="icon" width="auto" height="auto">
+                            <span>Be the first to try new products before they hit the shelves.</span>    
+                            </div>
+                                
+                        </div>
                     </div>
-                        
                 </div>
-                </div>
-                </div>
-                </div>
+            </div>
                 <!-- One-time Order -->
                 <div class="label-box one_time_container">
-                <input type="radio" id="one-time" value="one-time" name="radio" class="radio-custom" hidden="">
+                    <input type="radio" id="one-time" value="one-time" name="radio" class="radio-custom" hidden="">
                     <label class="radio-label one-time" for="one-time">
-                    <div class="radio-text-box">
-                    <div class="heading-wrapper">
-                        <div class="main-heading">one-time purchase</div>
-                    </div>
-                    </div>
-                <div class="price-box">
-                    <div class="subsc main-price main-price-all cut-price subs_price"></div>
-                        <div class="main-price main-price-all " id="one_time_price">$32.00</div>
-                </div>
-                </label>
+                        <div class="radio-text-box">
+                        <div class="heading-wrapper">
+                            <div class="main-heading">one-time purchase</div>
+                        </div>
+                        </div>
+                        <div class="price-box">
+                            <div class="subsc main-price main-price-all cut-price subs_price"></div>
+                                <div class="main-price main-price-all " id="one_time_price">$32.00</div>
+                        </div>
+                    </label>
                 </div>
             </div>
         </div>
@@ -92,6 +92,93 @@
     .custom_subscription .label-box {
         border: 1px solid var(--Main, #7A5344);
         padding: 20px;
+    }
+    .custom_subscription .radio-label {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: space-between;
+        cursor: pointer;
+        color: #2D2826;
+        text-align: center;
+        font-family: "PT Serif";
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        letter-spacing: -1.4px;
+        text-transform: capitalize;
+    }
+    @media (max-width: 1400px) {
+        .subscription-widget .main-heading {
+            font-size: 28px;
+        }
+    }
+    .custom_subscription .heading {
+        color: #2D2826;
+        text-align: center;
+        font-family: "PT Serif";
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        letter-spacing: -1.4px;
+        text-transform: capitalize;
+    }
+    .custom_subscription .price-box {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+    .subsc.main-price.main-price-all.cut-price {
+        text-decoration-line: line-through;
+        color: var(--Rectangle-6, #8EA1BF);
+        font-family: Inter;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        font-size: 16px;
+    }
+    @media (max-width: 1400px) {
+        .subscription-widget .main-price-all {
+            font-size: 28px;
+        }
+    }
+    .custom_subscription .subs_price {
+        color: var(--Main, #7A5344);
+        text-align: center;
+        font-family: Inter;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 140%;
+        text-transform: capitalize;
+    }
+    .custom_subscription .icon-text {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        gap: 10px;
+        padding-top: 10px;
+    }
+    .custom_subscription .wrap {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-direction: column;
+    }
+    .custom_subscription .wrap img {
+        max-width: 40px;
+    }
+    .custom_subscription .icon-text span {
+        color: #000;
+        text-align: center;
+        font-family: "PT Serif";
+        font-size: 12px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 140%;
+        max-width: 144px;
     }
 </style>
 
