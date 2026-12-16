@@ -589,7 +589,7 @@
         "enable_sticky_add_to_cart": true,
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 0,
-        "padding-block-end": 0
+        "padding-block-end": 22
       }
     },
     "hero_PE3biJ": {
@@ -599,7 +599,7 @@
           "type": "_marquee",
           "settings": {
             "movement_direction": "normal",
-            "background_color": "#F6EFE3",
+            "background_color": "#f6efe3",
             "transparent_background": false,
             "padding-block-start": 24,
             "padding-block-end": 24,
@@ -770,7 +770,7 @@
           "type": "_marquee",
           "settings": {
             "movement_direction": "reverse",
-            "background_color": "#F6EFE3",
+            "background_color": "#f6efe3",
             "transparent_background": false,
             "padding-block-start": 24,
             "padding-block-end": 24,
@@ -942,6 +942,7 @@
         "marquee_JmLwk6",
         "marquee_P7n7mt"
       ],
+      "custom_css": [],
       "name": "t:names.hero_marquee",
       "settings": {
         "media_type_1": "image",
@@ -963,15 +964,15 @@
         "section_width": "page-width",
         "section_height": "auto",
         "section_height_custom": 50,
-        "background_color": "#FFFFFF",
+        "background_color": "#ffffff",
         "toggle_overlay": false,
         "overlay_color": "#00000026",
         "overlay_style": "gradient",
         "gradient_direction": "to top",
         "blurred_reflection": false,
         "reflection_opacity": 75,
-        "padding-block-start": 22,
-        "padding-block-end": 22
+        "padding-block-start": 0,
+        "padding-block-end": 0
       }
     },
     "product_recommendations_qggXJq": {
