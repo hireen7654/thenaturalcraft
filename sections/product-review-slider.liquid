@@ -3,12 +3,12 @@
 %}
 
 
-<div class="product-review-slider review-slider-{{ section.id }}">
+<div class="product-review-slider review-slider-{{ section.id }}" id="product-review-{{ section.id }}">
     <div class="review-slider-container">
         <div class="review-slider-content">
             <div class="review-header">{{ section.settings.heading }}</div>
 
-                <div class="fans-video-carousel owl-carousel owl-theme">
+                <div class="review-slider-carousel owl-carousel owl-theme">
 
                     {% for item in reviews %}
 
@@ -105,16 +105,16 @@
 
 <script>
 (function() {
-  function initFansVideoSlider() {
+  function initProductReviewSlider() {
     var section = document.getElementById(
-      'FansVideo-{{ section.id }}'
+      'product-review-{{ section.id }}'
     );
 
     if (!section || !window.jQuery ||
         !jQuery.fn.owlCarousel) return;
 
     var carousel = jQuery(
-      section.querySelector('.fans-video-carousel')
+      section.querySelector('.review-slider-carousel')
     );
 
     if (carousel.hasClass('owl-loaded')) return;
@@ -127,35 +127,7 @@
       autoplay: false,
       smartSpeed: 500,
       slideBy: 1,
-
-      responsive: {
-        0: {
-          items: 1.5
-        },
-        600: {
-          items: 3
-        },
-        1000: {
-          items: 4
-        },
-        1400: {
-          items: 4.5
-        }
-      }
-    });
-
-    // Pause videos when slider moves
-    carousel.on('changed.owl.carousel', function() {
-      section.querySelectorAll('video').forEach(function(video) {
-        video.pause();
-
-        var media = video.closest('.fans-video-media');
-        if (media) {
-          media.classList.remove('is-playing');
-        }
-
-        video.controls = false;
-      });
+      items: 2
     });
   }
 
@@ -167,7 +139,7 @@
 
       if (window.jQuery && jQuery.fn.owlCarousel) {
         clearInterval(timer);
-        initFansVideoSlider();
+        initProductReviewSlider();
       }
 
       if (attempts >= 50) {
@@ -181,7 +153,7 @@
 
   document.addEventListener('shopify:section:load', function(event) {
     if (event.target.querySelector(
-      '#FansVideo-{{ section.id }}'
+      '#product-review-{{ section.id }}'
     )) {
       waitForOwl();
     }
