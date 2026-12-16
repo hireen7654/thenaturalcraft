@@ -39,6 +39,7 @@
             "media_columns": "two",
             "image_gap": 4,
             "large_first_image": false,
+            "icons_style": "arrow",
             "slideshow_controls_style": "counter",
             "slideshow_mobile_controls_style": "dots",
             "thumbnail_position": "right",
@@ -86,6 +87,14 @@
             "padding-inline-end": 0
           },
           "blocks": {
+            "custom_liquid_LncKK9": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<!-- UNIVERSAL CUSTOMER RATING -->\n\n<div class=\"universal-rating\">\n  <div class=\"universal-rating-stars\" aria-label=\"5 stars\">\n    ★★★★★\n  </div>\n\n  <span class=\"universal-rating-score\">4.9</span>\n  <span class=\"universal-rating-divider\">|</span>\n  <span class=\"universal-rating-customers\">\n    10,000+ Happy Customers\n  </span>\n</div>\n\n<style>\n  /* MAIN CONTAINER */\n  .universal-rating {\n    display: flex;\n    align-items: center;\n    flex-wrap: wrap;\n    gap: 7px;\n    width: 100%;\n    margin: 0;\n    padding: 0 0 6px;\n    font-family: inherit;\n    line-height: 1.2;\n  }\n\n  /* GOLD STARS */\n  .universal-rating-stars {\n    color: #FFB800;\n    font-size: 13px;\n    letter-spacing: 1px;\n    white-space: nowrap;\n    line-height: 1;\n  }\n\n  /* RATING NUMBER */\n  .universal-rating-score {\n    color: #222222;\n    font-size: 13px;\n    font-weight: 700;\n  }\n\n  /* DIVIDER */\n  .universal-rating-divider {\n    color: #BBBBBB;\n    font-size: 13px;\n  }\n\n  /* CUSTOMER COUNT */\n  .universal-rating-customers {\n    color: #555555;\n    font-size: 13px;\n    font-weight: 400;\n  }\n\n  /* MOBILE */\n  @media screen and (max-width: 749px) {\n    .universal-rating {\n      gap: 5px;\n    }\n\n    .universal-rating-stars {\n      font-size: 12px;\n      letter-spacing: 0.5px;\n    }\n\n    .universal-rating-score,\n    .universal-rating-divider,\n    .universal-rating-customers {\n      font-size: 12px;\n    }\n  }\n</style>"
+              },
+              "blocks": {}
+            },
             "group_icgrde": {
               "type": "group",
               "name": "t:names.header",
@@ -117,6 +126,7 @@
                 "border_opacity": 100,
                 "border_color": "",
                 "border_radius": 0,
+                "link": "",
                 "open_in_new_tab": false,
                 "placeholder": "",
                 "padding-block-start": 0,
@@ -220,6 +230,7 @@
                 "stacking": true,
                 "text_color": "",
                 "show_pickup_availability": false,
+                "show_physical_stores": true,
                 "gift_card_form": true,
                 "recipient_button_style": "default",
                 "recipient_button_background": "{{ settings.color_palette.background }}",
@@ -302,6 +313,7 @@
             }
           },
           "block_order": [
+            "custom_liquid_LncKK9",
             "group_icgrde",
             "divider_VJhene",
             "variant_picker_R3rGDr",
