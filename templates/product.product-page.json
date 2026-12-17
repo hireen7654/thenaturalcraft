@@ -975,6 +975,13 @@
         "padding-block-end": 0
       }
     },
+    "product_review_slider_JbKDFL": {
+      "type": "product-review-slider",
+      "name": "Product Review Slider",
+      "settings": {
+        "heading": "<h3>Real Women. <em>Real Glow.</em></h3>"
+      }
+    },
     "product_recommendations_qggXJq": {
       "type": "product-recommendations",
       "blocks": {
@@ -1115,13 +1122,6 @@
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 48,
         "padding-block-end": 48
-      }
-    },
-    "product_review_slider_JbKDFL": {
-      "type": "product-review-slider",
-      "name": "Product Review Slider",
-      "settings": {
-        "heading": ""
       }
     }
   },
