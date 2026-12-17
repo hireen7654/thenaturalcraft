@@ -1,8 +1,25 @@
-<div class="custom-text-img-slider slider-{{ section.id }}"></div>
+{%- liquid
+  assign s = section.settings
+-%}
+
+<div class="custom-text-img-slider slider-{{ section.id }}">
+    <div class="custome-slider-container">
+        <div class="custom-slider-header">
+            {{ s.heading }}
+        </div>
+    </div>
+</div>
 
 {%  schema %}
 {
     "name": "Custom Text IMG Slider",
+    "settings": [
+        {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading"
+        }
+    ],
     "presets": [
         {
             "name": "Custom Text IMG Slider"
