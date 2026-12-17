@@ -1047,6 +1047,7 @@
       "name": "Custom Text IMG Slider",
       "settings": {
         "heading": "<h2>Glow-Enhancing Actives</h2>",
+        "subtext": "<p>Tallow infused with nature’s most powerful actives & antioxidants—handcrafted to deeply nourish, restore, and reveal your most radiant glow.</p>",
         "loop": false
       }
     }
