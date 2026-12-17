@@ -670,7 +670,7 @@
                 "accordion_row_zyn6mx": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Lavender Citrus Bliss 🌸",
+                    "heading": "No Perfume. Just Plum.",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -679,7 +679,7 @@
                     "text_mVMjHz": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>🌸 Indulge in a spa-like experience. Breathe in the uplifting notes of sun-ripened Blood Orange and calming Lavender—fresh, bright, and utterly intoxicating.</p>",
+                        "text": "<p>The soft scent comes from cold-pressed virgin plum oil, faintly sweet and gone the moment you rinse.<br/><br/>There's no perfume and no essential oils in this formula, so there's nothing to irritate sensitive noses.<br/></p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -709,7 +709,7 @@
                 "accordion_row_AxkwxX": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "How To Use",
+                    "heading": "How to Use",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -718,7 +718,7 @@
                     "text_4zVLya": {
                       "type": "text",
                       "settings": {
-                        "text": "<h4><strong>A Luxurious Ritual for Radiant Skin</strong> ✨</h4><p>🌞 <strong>Morning Glow:</strong> Apply a light layer for a dewy, radiant base before makeup.</p><p>🌙 <strong>Nighttime Nourishment:</strong> Massage a thicker layer into skin <strong>30 minutes before bed</strong> for deep hydration.</p><p>💋 <strong>Multi-Use Magic:</strong> Use on <strong>lips, neck, hands, or anywhere needing extra care</strong>.</p><p>🛍 <strong>[GET YOUR GLOW NOW]</strong> <em>(Your Skin Will Thank You!)</em></p><p>Note: It's advisable to conduct a patch test when trying new skincare products to ensure compatibility with your skin.</p>",
+                        "text": "<ol><li>Press two pumps into dry hands.</li><li>Massage gently over dry skin until makeup and sunscreen melt into a silky slip.</li><li>Add a little water and keep massaging. The oil turns milky.</li><li>Rinse clean with water. No washcloth needed.</li></ol>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
