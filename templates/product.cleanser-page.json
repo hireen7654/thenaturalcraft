@@ -1,0 +1,1627 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "product-information",
+      "blocks": {
+        "disclosures_g9mWze": {
+          "type": "disclosures",
+          "name": "t:names.disclosures",
+          "settings": {
+            "heading": "Disclosures",
+            "heading_preset": "h5",
+            "open_by_default": false,
+            "icon": "caret",
+            "disclosure_heading_preset": "h6",
+            "text_color": "",
+            "dividers": true,
+            "divider_color": "{{ settings.color_palette.color2 }}",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "media-gallery": {
+          "type": "_product-media-gallery",
+          "static": true,
+          "settings": {
+            "media_presentation": "carousel",
+            "media_columns": "two",
+            "image_gap": 4,
+            "large_first_image": false,
+            "icons_style": "arrow",
+            "slideshow_controls_style": "thumbnails",
+            "slideshow_mobile_controls_style": "thumbnails",
+            "thumbnail_position": "bottom",
+            "thumbnail_width": 50,
+            "thumbnail_radius": 0,
+            "aspect_ratio": "adapt",
+            "constrain_to_viewport": true,
+            "media_fit": "contain",
+            "media_radius": 0,
+            "extend_media": false,
+            "zoom": true,
+            "video_loop": false,
+            "hide_variants": true,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "product-details": {
+          "type": "_product-details",
+          "static": true,
+          "settings": {
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "custom",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "details_position": "flex-start",
+            "gap": 8,
+            "sticky_details_desktop": true,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "custom_liquid_LncKK9": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<!-- UNIVERSAL CUSTOMER RATING -->\n\n<div class=\"universal-rating\">\n  <div class=\"universal-rating-stars\" aria-label=\"5 stars\">\n    ★★★★★\n  </div>\n\n  <span class=\"universal-rating-score\">4.9</span>\n  <span class=\"universal-rating-divider\">|</span>\n  <span class=\"universal-rating-customers\">\n    10,000+ Happy Customers\n  </span>\n</div>\n\n<style>\n  /* MAIN CONTAINER */\n  .universal-rating {\n    display: flex;\n    align-items: center;\n    flex-wrap: wrap;\n    gap: 7px;\n    width: 100%;\n    margin: 0;\n    padding: 0 0 6px;\n    font-family: inherit;\n    line-height: 1.2;\n  }\n\n  /* GOLD STARS */\n  .universal-rating-stars {\n    color: #FFB800;\n    font-size: 13px;\n    letter-spacing: 1px;\n    white-space: nowrap;\n    line-height: 1;\n  }\n\n  /* RATING NUMBER */\n  .universal-rating-score {\n    color: #222222;\n    font-size: 13px;\n    font-weight: 700;\n  }\n\n  /* DIVIDER */\n  .universal-rating-divider {\n    color: #BBBBBB;\n    font-size: 13px;\n  }\n\n  /* CUSTOMER COUNT */\n  .universal-rating-customers {\n    color: #555555;\n    font-size: 13px;\n    font-weight: 400;\n  }\n\n  /* MOBILE */\n  @media screen and (max-width: 749px) {\n    .universal-rating {\n      gap: 5px;\n    }\n\n    .universal-rating-stars {\n      font-size: 12px;\n      letter-spacing: 0.5px;\n    }\n\n    .universal-rating-score,\n    .universal-rating-divider,\n    .universal-rating-customers {\n      font-size: 12px;\n    }\n  }\n</style>"
+              },
+              "blocks": {}
+            },
+            "custom_liquid_URTFTF": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<div class=\"nc-brand\">\n    <svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\">\n      <path d=\"M17.5 4.5a11.5 11.5 0 1 0 10 17.2A9.2 9.2 0 0 1 17.5 4.5z\" fill=\"#b8923a\"></path>\n      <path d=\"M25 5l.9 2.4 2.4.9-2.4.9L25 11.6l-.9-2.4-2.4-.9 2.4-.9z\" fill=\"#b8923a\"></path>\n      <path d=\"M29 12l.6 1.5 1.5.6-1.5.6L29 16.2l-.6-1.5-1.5-.6 1.5-.6z\" fill=\"#b8923a\"></path>\n    </svg>\n    <span>Hand-Crafted</span>\n    <span class=\"nc-divider\" aria-hidden=\"true\"></span>\n    <span class=\"nc-claim\"><b>98%</b> Naturally Derived</span>\n  </div>\n<style>\n.nc-brand {\n    display: flex;\n    align-items: center;\n    flex-wrap: nowrap;\n    gap: 10px;\n    margin: 0 0 8px;\n    color: #8a6a24;\n    font-size: 17px;\n    font-weight: 400;\n    letter-spacing: 0.1em;\n    white-space: nowrap;\n}\n.nc-brand svg {\n    width: 24px;\n    height: 24px;\n    flex: none;\n}\n.nc-brand .nc-divider {\n    flex: none;\n    width: 1px;\n    height: 16px;\n    background: rgba(184, 146, 58, 0.6);\n}\n.nc-brand .nc-claim {\n    flex: none;\n    color: #5a5246;\n    font-size: 12.5px;\n    font-weight: 500;\n    letter-spacing: 0.14em;\n    text-transform: uppercase;\n    white-space: nowrap;\n}\n</style>"
+              },
+              "blocks": {}
+            },
+            "group_icgrde": {
+              "type": "group",
+              "name": "t:names.header",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "background_media": "none",
+                "background_color": "",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "text_xrnftG": {
+                  "type": "text",
+                  "name": "t:names.product_title",
+                  "settings": {
+                    "text": "<h1>{{ closest.product.title }}</h1>",
+                    "width": "100%",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "h3",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_DVhbAU": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>The Glow Everyone’s Obsessed With</p>",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "price_tVjtKg": {
+                  "type": "price",
+                  "settings": {
+                    "show_sale_price_first": true,
+                    "show_installments": false,
+                    "show_tax_info": false,
+                    "type_preset": "h4",
+                    "width": "100%",
+                    "alignment": "left",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "text_color": "",
+                    "padding-block-start": 4,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_xrnftG",
+                "text_DVhbAU",
+                "price_tVjtKg"
+              ]
+            },
+            "divider_VJhene": {
+              "type": "_divider",
+              "name": "t:names.divider",
+              "disabled": true,
+              "settings": {
+                "thickness": 1,
+                "corner_radius": "square",
+                "divider_color": "{{ settings.color_palette.color2 }}",
+                "width_percent": 100,
+                "padding-block-start": 0,
+                "padding-block-end": 0
+              },
+              "blocks": {}
+            },
+            "divider_JFKxkg": {
+              "type": "_divider",
+              "name": "t:names.divider",
+              "settings": {
+                "thickness": 2,
+                "corner_radius": "square",
+                "divider_color": "#b8923a",
+                "width_percent": 20,
+                "padding-block-start": 12,
+                "padding-block-end": 12
+              },
+              "blocks": {}
+            },
+            "variant_picker_R3rGDr": {
+              "type": "variant-picker",
+              "disabled": true,
+              "settings": {
+                "variant_style": "buttons",
+                "show_swatches": false,
+                "option_label_text_color": "",
+                "variant_style_class": "default",
+                "custom_variant_background": "{{ settings.color_palette.background }}",
+                "custom_variant_text": "{{ settings.color_palette.foreground }}",
+                "custom_variant_border": "{{ settings.color_palette.foreground }}",
+                "selected_variant_style_class": "default",
+                "custom_selected_variant_background": "{{ settings.color_palette.foreground }}",
+                "custom_selected_variant_text": "{{ settings.color_palette.background }}",
+                "custom_selected_variant_border": "{{ settings.color_palette.foreground }}",
+                "alignment": "left",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "text_aEtTtq": {
+              "type": "text",
+              "name": "t:names.product_description",
+              "settings": {
+                "text": "{{ closest.product.description }}",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 18,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "buy_buttons_eYQEYi": {
+              "type": "buy-buttons",
+              "settings": {
+                "stacking": true,
+                "text_color": "",
+                "show_pickup_availability": false,
+                "show_physical_stores": true,
+                "gift_card_form": true,
+                "recipient_button_style": "default",
+                "recipient_button_background": "{{ settings.color_palette.background }}",
+                "recipient_button_text": "{{ settings.color_palette.foreground }}",
+                "recipient_button_border": "{{ settings.color_palette.foreground }}",
+                "selected_recipient_button_style": "default",
+                "selected_recipient_button_background": "{{ settings.color_palette.foreground }}",
+                "selected_recipient_button_text": "{{ settings.color_palette.background }}",
+                "selected_recipient_button_border": "{{ settings.color_palette.foreground }}",
+                "input_style": "default",
+                "input_background_color": "{{ settings.color_palette.background }}",
+                "input_text_color": "{{ settings.color_palette.foreground }}",
+                "input_border_color": "{{ settings.color_palette.foreground }}",
+                "border_width": 1,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 18,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "quantity": {
+                  "type": "quantity",
+                  "static": true,
+                  "settings": {
+                    "input_style": "default",
+                    "input_background_color": "{{ settings.color_palette.background }}",
+                    "input_text_color": "{{ settings.color_palette.foreground }}",
+                    "input_border_color": "{{ settings.color_palette.foreground }}",
+                    "border_width": 1,
+                    "border_radius": 0
+                  },
+                  "blocks": {}
+                },
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "static": true,
+                  "settings": {
+                    "style_class": "button",
+                    "custom_button_background": "{{ settings.color_palette.foreground }}",
+                    "custom_button_text": "{{ settings.color_palette.background }}",
+                    "custom_button_border": "{{ settings.color_palette.background }}"
+                  },
+                  "blocks": {}
+                },
+                "accelerated-checkout": {
+                  "type": "accelerated-checkout",
+                  "disabled": true,
+                  "static": true,
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": []
+            },
+            "custom_liquid_ziRjMq": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<div class=\"box-info-wrapper\">\n    <div class=\"info-boxes\">\n        <div class=\"info-box\"><strong>Melts It All</strong><span>makeup &amp; sunscreen</span></div>\n        <div class=\"info-box\"><strong>Zero Residue</strong><span>no wash cloth needed</span></div>\n        <div class=\"info-box\"><strong>Extra Gentle</strong><span>around the eyes</span></div>\n    </div>\n</div>\n<style>\n    .box-info-wrapper .info-boxes {\n        display: flex;\n        align-items: center;\n        gap: 8px;\n    }\n    .box-info-wrapper .info-boxes .info-box {\n        padding: 9px 8px 10px;\n        background: #fbf6ea;\n        border: 1px solid rgba(138, 106, 36, 0.35);\n        border-radius: 6px;\n        text-align: center;\n    }\n    .box-info-wrapper .info-boxes strong {\n        display: block;\n        margin: 0 0 2px;\n        font-family: \"Marcellus\", \"Optima\", \"Palatino Linotype\", serif;\n        font-weight: 400;\n        font-size: 21px;\n        line-height: 1.15;\n        color: #8a6a24;\n    }\n    .box-info-wrapper .info-boxes span {\n        display: block;\n        font-size: 14px;\n        line-height: 1.25;\n        color: #3a3326;\n    }\n</style>"
+              },
+              "blocks": {}
+            },
+            "product_subscription_WhrQaL": {
+              "type": "product-subscription",
+              "name": "Product Sbscription",
+              "settings": {},
+              "blocks": {}
+            },
+            "accordion_jq6nfy": {
+              "type": "accordion",
+              "name": "t:names.accordion",
+              "settings": {
+                "icon": "caret",
+                "dividers": true,
+                "divider_color": "",
+                "type_preset": "h6",
+                "background_color": "",
+                "text_color": "",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 14,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "accordion_row_aPzFDN": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Why Women Are Obsessed 💛",
+                    "open_by_default": true,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_mGHVHJ": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h4><strong>Your Skin’s New Obsession 💛</strong></h4><p>✔️ <strong>Instant Glow & Firmness</strong> – Fades fine lines & brightens complexion<br/><br/>✔️ <strong>24-Hour Hydration</strong> – Say goodbye to dry, dull skin<br/><br/>✔️ <strong>98% Natural</strong> – No toxins, only the best ingredients<br/><br/>✔️ <strong>All-in-One Balm</strong> – Face, lips, hands, neck—one jar does it all</p><p>💬 <strong>\"This is my glow-up in a jar! Hydrates all day, smells like a dream, and my skin’s never looked healthier. I’m hooked!\"</strong> – Bree S. ⭐⭐⭐⭐⭐</p><p>✨ <strong>Dull, dry skin? Not anymore.</strong> Youthful Glow Balm is your <strong>daily ritual for lasting hydration, firm skin, and a silky-smooth glow.</strong> Unlike conventional moisturizers, this <strong>bioavailable formula mimics your skin’s natural barrier</strong>—delivering deep nourishment in every use.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_mGHVHJ"
+                  ]
+                },
+                "accordion_row_hG633d": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "What's Inside? 🌿",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_iRJtTN": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>💛 <strong>Grass-Fed Tallow</strong> – Deeply nourishes, mimicking skin’s natural oils<br/>🍊 <strong>Vitamin C (THD Ascorbate)</strong> – Brightens, firms & protects<br/>🌿 <strong>Bakuchiol (Botanical Retinol)</strong> – Smooths fine lines & boosts elasticity<br/>🧡 <strong>Astaxanthin & Buriti Oil</strong> – Ultimate antioxidants for youthful radiance<br/>💦 <strong>Olive Squalane & Jojoba Oil</strong> – Hydrates without greasiness</p><p>✔ <strong>98% Natural | 20% Organic</strong><br/>✔ <strong>Handcrafted in California</strong></p><p><strong>All</strong> <strong>Ingredients:</strong> Grass-Fed Tallow, Raw Mango Butter*, Jojoba Oil*, Olive Squalane, Coconut Fruit Extract, Beeswax*, Arrowroot*, Rosehip Oil*, THD Vitamin C (Tetrahexyldecyl Ascorbate), Blood Orange Oil, Lavender Oil, Star Anise Oil, Buriti Oil, Bakuchiol, Astaxanthin, Vitamin E (natural)</p><p><em>*Ingredient from organic farming</em></p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_iRJtTN"
+                  ]
+                },
+                "accordion_row_zyn6mx": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "Lavender Citrus Bliss 🌸",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_mVMjHz": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>🌸 Indulge in a spa-like experience. Breathe in the uplifting notes of sun-ripened Blood Orange and calming Lavender—fresh, bright, and utterly intoxicating.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_mVMjHz"
+                  ]
+                },
+                "accordion_row_AxkwxX": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "How To Use",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_4zVLya": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<h4><strong>A Luxurious Ritual for Radiant Skin</strong> ✨</h4><p>🌞 <strong>Morning Glow:</strong> Apply a light layer for a dewy, radiant base before makeup.</p><p>🌙 <strong>Nighttime Nourishment:</strong> Massage a thicker layer into skin <strong>30 minutes before bed</strong> for deep hydration.</p><p>💋 <strong>Multi-Use Magic:</strong> Use on <strong>lips, neck, hands, or anywhere needing extra care</strong>.</p><p>🛍 <strong>[GET YOUR GLOW NOW]</strong> <em>(Your Skin Will Thank You!)</em></p><p>Note: It's advisable to conduct a patch test when trying new skincare products to ensure compatibility with your skin.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_4zVLya"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_aPzFDN",
+                "accordion_row_hG633d",
+                "accordion_row_zyn6mx",
+                "accordion_row_AxkwxX"
+              ]
+            }
+          },
+          "block_order": [
+            "custom_liquid_LncKK9",
+            "custom_liquid_URTFTF",
+            "group_icgrde",
+            "divider_VJhene",
+            "divider_JFKxkg",
+            "variant_picker_R3rGDr",
+            "text_aEtTtq",
+            "buy_buttons_eYQEYi",
+            "custom_liquid_ziRjMq",
+            "product_subscription_WhrQaL",
+            "accordion_jq6nfy"
+          ]
+        }
+      },
+      "block_order": [
+        "disclosures_g9mWze"
+      ],
+      "settings": {
+        "content_width": "content-center-aligned",
+        "desktop_media_position": "left",
+        "equal_columns": false,
+        "limit_details_width": false,
+        "gap": 48,
+        "enable_sticky_add_to_cart": true,
+        "background_color": "{{ settings.color_palette.background }}",
+        "padding-block-start": 0,
+        "padding-block-end": 22
+      }
+    },
+    "hero_PE3biJ": {
+      "type": "hero",
+      "blocks": {
+        "marquee_JmLwk6": {
+          "type": "_marquee",
+          "settings": {
+            "movement_direction": "normal",
+            "background_color": "#f6efe3",
+            "transparent_background": false,
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "gap_between_elements": 24
+          },
+          "blocks": {
+            "icon_Tn9ytx": {
+              "type": "icon",
+              "name": "t:names.icon",
+              "settings": {
+                "icon": "star",
+                "width": 24,
+                "link": "",
+                "open_in_new_tab": false,
+                "icon_color": ""
+              },
+              "blocks": {}
+            },
+            "text_FweFrz": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Soften <em>Your Hands</em></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "icon_9XDxnR": {
+              "type": "icon",
+              "name": "t:names.icon",
+              "settings": {
+                "icon": "star",
+                "width": 24,
+                "link": "",
+                "open_in_new_tab": false,
+                "icon_color": ""
+              },
+              "blocks": {}
+            },
+            "text_AnVynW": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Glow <em>Your Face</em></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "icon_AmMyRF": {
+              "type": "icon",
+              "name": "t:names.icon",
+              "settings": {
+                "icon": "star",
+                "width": 24,
+                "link": "",
+                "open_in_new_tab": false,
+                "icon_color": ""
+              },
+              "blocks": {}
+            },
+            "text_hiXP3F": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Nourish <em>Your Neck</em></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "icon_Qy3y9U": {
+              "type": "icon",
+              "name": "t:names.icon",
+              "settings": {
+                "icon": "star",
+                "width": 24,
+                "link": "",
+                "open_in_new_tab": false,
+                "icon_color": ""
+              },
+              "blocks": {}
+            },
+            "text_9hN9pi": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Restore <em>Your Lips</em></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h2",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "icon_Tn9ytx",
+            "text_FweFrz",
+            "icon_9XDxnR",
+            "text_AnVynW",
+            "icon_AmMyRF",
+            "text_hiXP3F",
+            "icon_Qy3y9U",
+            "text_9hN9pi"
+          ]
+        },
+        "marquee_P7n7mt": {
+          "type": "_marquee",
+          "settings": {
+            "movement_direction": "reverse",
+            "background_color": "#f6efe3",
+            "transparent_background": false,
+            "padding-block-start": 24,
+            "padding-block-end": 24,
+            "gap_between_elements": 24
+          },
+          "blocks": {
+            "icon_TYLyad": {
+              "type": "icon",
+              "name": "t:names.icon",
+              "settings": {
+                "icon": "star",
+                "width": 16,
+                "link": "",
+                "open_in_new_tab": false,
+                "icon_color": ""
+              },
+              "blocks": {}
+            },
+            "text_g9dEmt": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Soften <em>Your Hands</em></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "paragraph",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "icon_wymWGb": {
+              "type": "icon",
+              "name": "t:names.icon",
+              "settings": {
+                "icon": "star",
+                "width": 16,
+                "link": "",
+                "open_in_new_tab": false,
+                "icon_color": ""
+              },
+              "blocks": {}
+            },
+            "text_Ma9d3x": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Glow <em>Your Face</em></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "paragraph",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "icon_3jHrad": {
+              "type": "icon",
+              "name": "t:names.icon",
+              "settings": {
+                "icon": "star",
+                "width": 16,
+                "link": "",
+                "open_in_new_tab": false,
+                "icon_color": ""
+              },
+              "blocks": {}
+            },
+            "text_cBUyfN": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Nourish <em>Your Neck</em></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "paragraph",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "icon_qQg6Lt": {
+              "type": "icon",
+              "name": "t:names.icon",
+              "settings": {
+                "icon": "star",
+                "width": 16,
+                "link": "",
+                "open_in_new_tab": false,
+                "icon_color": ""
+              },
+              "blocks": {}
+            },
+            "text_HDk3fT": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Restore <em>Your Lips</em></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "paragraph",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "icon_TYLyad",
+            "text_g9dEmt",
+            "icon_wymWGb",
+            "text_Ma9d3x",
+            "icon_3jHrad",
+            "text_cBUyfN",
+            "icon_qQg6Lt",
+            "text_HDk3fT"
+          ]
+        }
+      },
+      "block_order": [
+        "marquee_JmLwk6",
+        "marquee_P7n7mt"
+      ],
+      "custom_css": [],
+      "name": "t:names.hero_marquee",
+      "settings": {
+        "media_type_1": "image",
+        "media_type_2": "image",
+        "stack_media_on_mobile": false,
+        "custom_mobile_media": false,
+        "media_type_1_mobile": "image",
+        "media_type_2_mobile": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "space-between",
+        "gap": 0,
+        "section_width": "page-width",
+        "section_height": "auto",
+        "section_height_custom": 50,
+        "background_color": "#ffffff",
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "gradient",
+        "gradient_direction": "to top",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 0,
+        "padding-block-end": 0
+      }
+    },
+    "product_review_slider_JbKDFL": {
+      "type": "product-review-slider",
+      "name": "Product Review Slider",
+      "settings": {
+        "heading": "<h3>Real Women. <em>Real Glow.</em></h3>"
+      }
+    },
+    "ingredient_list_8GAKry": {
+      "type": "ingredient-list",
+      "name": "Ingredient List",
+      "settings": {
+        "heading": "Glow-Enhancing",
+        "heading_accent": "Actives",
+        "description": "Camellia and rice bran oils with papaya enzymes, handcrafted in small batches to melt away the day and leave skin clean, clear, and comfortable.",
+        "ingredients": [
+          "camellia-oil",
+          "rice-bran-oil",
+          "plum-oil",
+          "ferment-enzymes"
+        ],
+        "link_label": "Full ingredient list",
+        "full_title": "Full ingredients",
+        "full_subtitle": "Everything in Oil Melt Cleanser.",
+        "full_items": "Rice bran oil\nCamellia seed oil\nCaprylic/capric triglyceride\nHydrogenated farnesene\nSorbeth-30 tetraoleate (emulsifier)\nPlum seed oil\nJojoba esters\nPapaya fruit ferment extract\nPapaya seed oil\nOlive-derived squalane\nMacadamia nut oil\nTamanu oil\nSea buckthorn berry CO2 extract\nRosemary CO2 extract\nVitamin E (tocopherol)\nAstaxanthin",
+        "without": "Mineral oil · Silicones · Added fragrance · Essential oils · Preservatives"
+      }
+    },
+    "custom_text_img_slider_MwWEke": {
+      "type": "custom-text-img-slider",
+      "blocks": {
+        "slide_aURBY4": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Buriti_Oil.jpg",
+            "title": "Buriti Fruit",
+            "text": "<p>Rich in Vitamins A & E, this antioxidant powerhouse protects against environmental stress and deeply nourishes.</p>"
+          }
+        },
+        "slide_QqDWBw": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/image_fx__59.jpg",
+            "title": "THD Vitamin C",
+            "text": "<p>A highly stable, oil-soluble form of Vitamin C that brightens, evens skin tone, and boosts collagen production.</p>"
+          }
+        },
+        "slide_XGAgbf": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Bakuchiol.jpg",
+            "title": "Bakuchiol",
+            "text": "<p>A gentle, plant-based retinol alternative that smooths fine lines, firms skin, and enhances elasticity without irritation.</p>"
+          }
+        },
+        "slide_WTNy68": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Grass-Fed-Tallow_1.jpg",
+            "title": "Grass-Fed Tallow",
+            "text": "<p>Deeply hydrates, replenishes nutrients, and strengthens the skin barrier for long-lasting moisture.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "slide_aURBY4",
+        "slide_QqDWBw",
+        "slide_XGAgbf",
+        "slide_WTNy68"
+      ],
+      "name": "Custom Text IMG Slider",
+      "settings": {
+        "heading": "<h2>Glow-Enhancing Actives</h2>",
+        "subtext": "<p>Tallow infused with nature’s most powerful actives & antioxidants—handcrafted to deeply nourish, restore, and reveal your most radiant glow.</p>",
+        "loop": false
+      }
+    },
+    "single_review_section_8fMiJ6": {
+      "type": "single-review-section",
+      "name": "Single Review Section",
+      "settings": {
+        "super_text": "Why Women Are Falling in Love",
+        "title": "<p>\"This is my glow-up in a jar! Hydrates all day, smells like a dream, and my skin’s never looked healthier. I’m hooked!\"</p>",
+        "image": "shopify://shop_images/Thumbnail_2.jpg",
+        "text": "BREE S."
+      }
+    },
+    "section_YPCkBb": {
+      "type": "section",
+      "blocks": {
+        "image_RwUWMG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2e371af4-4c97-401a-8a25-107de89a28c5_2edc16af-4d22-4f49-bfae-164b1f4f3a33.jpg",
+            "link": "",
+            "image_ratio": "square",
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "group_hKyMm8": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "custom",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "text_QMCqhU": {
+              "type": "text",
+              "name": "t:names.heading",
+              "settings": {
+                "text": "<h3>Radiant, Smooth &<em> Even-Toned Skin</em></h3>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "h3",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "accordion_4iAi4w": {
+              "type": "accordion",
+              "name": "t:names.accordion",
+              "settings": {
+                "icon": "caret",
+                "dividers": true,
+                "divider_color": "",
+                "type_preset": "h6",
+                "background_color": "",
+                "text_color": "",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "accordion_row_iYBUP7": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "💖Glow Your Face",
+                    "open_by_default": true,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_c7F4x4": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Brightens, firms, and deeply hydrates for a luminous, youthful complexion.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_c7F4x4"
+                  ]
+                },
+                "accordion_row_Xr4kxX": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "🌿Nourish Your Neck",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_a7JYfF": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Smooths fine lines and boosts elasticity for firmer, more supple skin.</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_a7JYfF"
+                  ]
+                },
+                "accordion_row_Hfmx3i": {
+                  "type": "_accordion-row",
+                  "settings": {
+                    "heading": "💋Restore Your Lips",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_XxHctK": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<p>Softens and replenishes dry, chapped lips with deep moisture..</p>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "text_color": "",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_XxHctK"
+                  ]
+                }
+              },
+              "block_order": [
+                "accordion_row_iYBUP7",
+                "accordion_row_Xr4kxX",
+                "accordion_row_Hfmx3i"
+              ]
+            }
+          },
+          "block_order": [
+            "text_QMCqhU",
+            "accordion_4iAi4w"
+          ]
+        }
+      },
+      "block_order": [
+        "image_RwUWMG",
+        "group_hKyMm8"
+      ],
+      "name": "t:names.image_with_text",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 32,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "background_media": "none",
+        "background_color": "",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_color": "",
+        "border_radius": 0,
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
+    },
+    "what_we_section_PJTezp": {
+      "type": "what-we-section",
+      "blocks": {
+        "what_we_bhFxWQ": {
+          "type": "whatWe",
+          "settings": {
+            "side": "left",
+            "text": "ZERO Artificial Colors"
+          }
+        },
+        "what_we_iLz6AY": {
+          "type": "whatWe",
+          "settings": {
+            "side": "left",
+            "text": "ZERO harsh Chemicals"
+          }
+        },
+        "what_we_jE3dXx": {
+          "type": "whatWe",
+          "settings": {
+            "side": "left",
+            "text": "ZERO Fragrance"
+          }
+        },
+        "what_we_qrGbWr": {
+          "type": "whatWe",
+          "settings": {
+            "side": "right",
+            "text": "ZERO Sulfates"
+          }
+        },
+        "what_we_8xWUAk": {
+          "type": "whatWe",
+          "settings": {
+            "side": "right",
+            "text": "ZERO Parabens"
+          }
+        },
+        "what_we_JWFgMQ": {
+          "type": "whatWe",
+          "settings": {
+            "side": "right",
+            "text": "ZERO Silicones"
+          }
+        }
+      },
+      "block_order": [
+        "what_we_bhFxWQ",
+        "what_we_iLz6AY",
+        "what_we_jE3dXx",
+        "what_we_qrGbWr",
+        "what_we_8xWUAk",
+        "what_we_JWFgMQ"
+      ],
+      "name": "What We Section",
+      "settings": {
+        "heading": "<h3>Clean Ingredients.<br/>Better Skin</h3>",
+        "subtext": "Unlike other moisturizers, our formula is 98% natural, USA handcrafted, and free from harsh chemicals."
+      }
+    },
+    "video_review_slider_DcbgYj": {
+      "type": "video-review-slider",
+      "name": "Fans Video Reviews",
+      "settings": {
+        "heading": "Loved By Hundreds Of Raving Fans",
+        "background_color": "#faf8f5"
+      }
+    },
+    "section_yFiKkF": {
+      "type": "section",
+      "blocks": {
+        "group_QFtp4p": {
+          "type": "group",
+          "name": "t:names.group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "background_color": "#d4c7b6",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "link": "",
+            "open_in_new_tab": false,
+            "placeholder": "",
+            "padding-block-start": 30,
+            "padding-block-end": 30,
+            "padding-inline-start": 30,
+            "padding-inline-end": 30
+          },
+          "blocks": {
+            "group_W8gCCi": {
+              "type": "group",
+              "name": "t:names.group",
+              "settings": {
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "flex-start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "background_media": "none",
+                "background_color": "",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "link": "",
+                "open_in_new_tab": false,
+                "placeholder": "",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "text_Ae7itm": {
+                  "type": "text",
+                  "name": "t:names.heading",
+                  "settings": {
+                    "text": "<h3>Try It Risk-Free<br/>60-Day Glow Guarantee!</h3>",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "text_gpATgH": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>We’re so confident you’ll love your glow that we’re offering a full 60-day money-back guarantee.😍 Love it or your money back—no questions asked!</p>",
+                    "width": "fit-content",
+                    "max_width": "none",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "text_Ae7itm",
+                "text_gpATgH"
+              ]
+            },
+            "image_J7FR8P": {
+              "type": "image",
+              "name": "t:names.image",
+              "settings": {
+                "image": "shopify://shop_images/money-back.png",
+                "link": "",
+                "image_ratio": "adapt",
+                "width": "custom",
+                "custom_width": 30,
+                "width_mobile": "custom",
+                "custom_width_mobile": 30,
+                "height": "fit",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_color": "",
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "group_W8gCCi",
+            "image_J7FR8P"
+          ]
+        }
+      },
+      "block_order": [
+        "group_QFtp4p"
+      ],
+      "name": "t:names.custom_section",
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "background_media": "none",
+        "background_color": "",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_color": "",
+        "border_radius": 0,
+        "padding-block-start": 30,
+        "padding-block-end": 30
+      }
+    }
+  },
+  "order": [
+    "main",
+    "hero_PE3biJ",
+    "product_review_slider_JbKDFL",
+    "ingredient_list_8GAKry",
+    "custom_text_img_slider_MwWEke",
+    "single_review_section_8fMiJ6",
+    "section_YPCkBb",
+    "what_we_section_PJTezp",
+    "video_review_slider_DcbgYj",
+    "section_yFiKkF"
+  ]
+}
