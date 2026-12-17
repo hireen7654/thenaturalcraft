@@ -7,6 +7,25 @@
         <div class="custom-slider-header">
             {{ s.heading }}
         </div>
+        <div class="gmd-slider-wrap" data-gmd-slider data-loop="{{ section.settings.loop }}">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    {%- for block in section.blocks -%}
+                    <div class="swiper-slide" {{ block.shopify_attributes }}>
+                        {%- if block.settings.image -%}
+                        {{ block.settings.image | image_url: width: 900 | image_tag: class: 'gmd-slider-img', loading: 'lazy', widths: '400,600,900', sizes: '(min-width: 750px) 33vw, 85vw' }}
+                        {%- else -%}
+                        {{ 'image' | placeholder_svg_tag: 'gmd-slider-ph' }}
+                        {%- endif -%}
+                        <h3 class="gmd-slider-title">{{ block.settings.title | escape }}</h3>
+                        <div class="gmd-slider-text">{{ block.settings.text }}</div>
+                    </div>
+                    {%- endfor -%}
+                </div>
+            </div>
+            <button type="button" class="gmd-arrow gmd-arrow-prev" aria-label="Previous slide">&larr;</button>
+            <button type="button" class="gmd-arrow gmd-arrow-next" aria-label="Next slide">&rarr;</button>
+        </div>
     </div>
 </div>
 
