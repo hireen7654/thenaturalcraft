@@ -6,6 +6,7 @@
     <div class="custome-slider-container">
         <div class="custom-slider-header">
             {{ s.heading }}
+            <p>{{ s.subtext }}</p>
         </div>
         <div class="gmd-slider-wrap" data-gmd-slider data-loop="{{ section.settings.loop }}">
             <div class="swiper">
@@ -113,6 +114,11 @@
             "type": "richtext",
             "id": "heading",
             "label": "Heading"
+        },
+        {
+            "type": "richtext",
+            "id": "subtext",
+            "label": "Sub-Text"
         },
         { "type": "checkbox", "id": "loop", "label": "Loop slides", "default": false }
     ],
