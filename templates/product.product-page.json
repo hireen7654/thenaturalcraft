@@ -1050,6 +1050,16 @@
         "subtext": "<p>Tallow infused with nature’s most powerful actives & antioxidants—handcrafted to deeply nourish, restore, and reveal your most radiant glow.</p>",
         "loop": false
       }
+    },
+    "single_review_section_8fMiJ6": {
+      "type": "single-review-section",
+      "name": "Single Review Section",
+      "settings": {
+        "super_text": "Why Women Are Falling in Love",
+        "title": "<p>\"This is my glow-up in a jar! Hydrates all day, smells like a dream, and my skin’s never looked healthier. I’m hooked!\"</p>",
+        "image": "shopify://shop_images/Thumbnail_2.jpg",
+        "text": "BREE S."
+      }
     }
   },
   "order": [
@@ -1057,6 +1067,7 @@
     "hero_PE3biJ",
     "product_review_slider_JbKDFL",
     "ingredient_list_8GAKry",
-    "custom_text_img_slider_MwWEke"
+    "custom_text_img_slider_MwWEke",
+    "single_review_section_8fMiJ6"
   ]
 }
