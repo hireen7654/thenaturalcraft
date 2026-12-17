@@ -1008,29 +1008,33 @@
         "slide_aURBY4": {
           "type": "slide",
           "settings": {
-            "title": "Ingredient name",
-            "text": "<p>Describe this ingredient.</p>"
+            "image": "shopify://shop_images/Buriti_Oil.jpg",
+            "title": "Buriti Fruit",
+            "text": "<p>Rich in Vitamins A & E, this antioxidant powerhouse protects against environmental stress and deeply nourishes.</p>"
           }
         },
         "slide_QqDWBw": {
           "type": "slide",
           "settings": {
-            "title": "Ingredient name",
-            "text": "<p>Describe this ingredient.</p>"
+            "image": "shopify://shop_images/image_fx__59.jpg",
+            "title": "THD Vitamin C",
+            "text": "<p>A highly stable, oil-soluble form of Vitamin C that brightens, evens skin tone, and boosts collagen production.</p>"
           }
         },
         "slide_XGAgbf": {
           "type": "slide",
           "settings": {
-            "title": "Ingredient name",
-            "text": "<p>Describe this ingredient.</p>"
+            "image": "shopify://shop_images/Bakuchiol.jpg",
+            "title": "Bakuchiol",
+            "text": "<p>A gentle, plant-based retinol alternative that smooths fine lines, firms skin, and enhances elasticity without irritation.</p>"
           }
         },
         "slide_WTNy68": {
           "type": "slide",
           "settings": {
-            "title": "Ingredient name",
-            "text": "<p>Describe this ingredient.</p>"
+            "image": "shopify://shop_images/Grass-Fed-Tallow_1.jpg",
+            "title": "Grass-Fed Tallow",
+            "text": "<p>Deeply hydrates, replenishes nutrients, and strengthens the skin barrier for long-lasting moisture.</p>"
           }
         }
       },
