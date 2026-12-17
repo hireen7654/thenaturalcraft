@@ -1337,6 +1337,66 @@
         "padding-block-start": 40,
         "padding-block-end": 40
       }
+    },
+    "what_we_section_PJTezp": {
+      "type": "what-we-section",
+      "blocks": {
+        "what_we_bhFxWQ": {
+          "type": "whatWe",
+          "settings": {
+            "side": "left",
+            "text": "ZERO Artificial Colors"
+          }
+        },
+        "what_we_iLz6AY": {
+          "type": "whatWe",
+          "settings": {
+            "side": "left",
+            "text": "ZERO harsh Chemicals"
+          }
+        },
+        "what_we_jE3dXx": {
+          "type": "whatWe",
+          "settings": {
+            "side": "left",
+            "text": "ZERO Fragrance"
+          }
+        },
+        "what_we_qrGbWr": {
+          "type": "whatWe",
+          "settings": {
+            "side": "right",
+            "text": "ZERO Sulfates"
+          }
+        },
+        "what_we_8xWUAk": {
+          "type": "whatWe",
+          "settings": {
+            "side": "right",
+            "text": "ZERO Parabens"
+          }
+        },
+        "what_we_JWFgMQ": {
+          "type": "whatWe",
+          "settings": {
+            "side": "right",
+            "text": "ZERO Silicones"
+          }
+        }
+      },
+      "block_order": [
+        "what_we_bhFxWQ",
+        "what_we_iLz6AY",
+        "what_we_jE3dXx",
+        "what_we_qrGbWr",
+        "what_we_8xWUAk",
+        "what_we_JWFgMQ"
+      ],
+      "name": "What We Section",
+      "settings": {
+        "heading": "<h3>Clean Ingredients.<br/>Better Skin</h3>",
+        "subtext": "Unlike other moisturizers, our formula is 98% natural, USA handcrafted, and free from harsh chemicals."
+      }
     }
   },
   "order": [
@@ -1346,6 +1406,7 @@
     "ingredient_list_8GAKry",
     "custom_text_img_slider_MwWEke",
     "single_review_section_8fMiJ6",
-    "section_YPCkBb"
+    "section_YPCkBb",
+    "what_we_section_PJTezp"
   ]
 }
