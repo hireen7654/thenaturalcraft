@@ -370,12 +370,6 @@
               },
               "blocks": {}
             },
-            "product_subscription_WhrQaL": {
-              "type": "product-subscription",
-              "name": "Product Sbscription",
-              "settings": {},
-              "blocks": {}
-            },
             "accordion_jq6nfy": {
               "type": "accordion",
               "name": "t:names.accordion",
@@ -400,7 +394,7 @@
                 "accordion_row_aPzFDN": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Why Women Are Obsessed 💛",
+                    "heading": "Why Women Are Obsessed",
                     "open_by_default": true,
                     "icon": "none",
                     "width": 20
@@ -409,7 +403,7 @@
                     "text_mGHVHJ": {
                       "type": "text",
                       "settings": {
-                        "text": "<h4><strong>Your Skin’s New Obsession 💛</strong></h4><p>✔️ <strong>Instant Glow & Firmness</strong> – Fades fine lines & brightens complexion<br/><br/>✔️ <strong>24-Hour Hydration</strong> – Say goodbye to dry, dull skin<br/><br/>✔️ <strong>98% Natural</strong> – No toxins, only the best ingredients<br/><br/>✔️ <strong>All-in-One Balm</strong> – Face, lips, hands, neck—one jar does it all</p><p>💬 <strong>\"This is my glow-up in a jar! Hydrates all day, smells like a dream, and my skin’s never looked healthier. I’m hooked!\"</strong> – Bree S. ⭐⭐⭐⭐⭐</p><p>✨ <strong>Dull, dry skin? Not anymore.</strong> Youthful Glow Balm is your <strong>daily ritual for lasting hydration, firm skin, and a silky-smooth glow.</strong> Unlike conventional moisturizers, this <strong>bioavailable formula mimics your skin’s natural barrier</strong>—delivering deep nourishment in every use.</p>",
+                        "text": "<p>Most cleansing oils lean on added fragrance to feel luxurious and preservatives to last. We left both out and let the oils speak for themselves.</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -430,16 +424,214 @@
                         "padding-inline-end": 0
                       },
                       "blocks": {}
+                    },
+                    "group_7NtTC3": {
+                      "type": "group",
+                      "name": "t:names.group",
+                      "settings": {
+                        "content_direction": "row",
+                        "vertical_on_mobile": true,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "align_baseline": false,
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "gap": 12,
+                        "width": "fill",
+                        "custom_width": 100,
+                        "width_mobile": "fill",
+                        "custom_width_mobile": 100,
+                        "height": "fit",
+                        "custom_height": 100,
+                        "background_media": "none",
+                        "background_color": "",
+                        "video_position": "cover",
+                        "background_image_position": "cover",
+                        "toggle_overlay": false,
+                        "overlay_color": "#00000026",
+                        "overlay_style": "solid",
+                        "gradient_direction": "to top",
+                        "border": "solid",
+                        "border_width": 1,
+                        "border_opacity": 100,
+                        "border_color": "",
+                        "border_radius": 0,
+                        "link": "",
+                        "open_in_new_tab": false,
+                        "placeholder": "",
+                        "padding-block-start": 10,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {
+                        "text_hpygHn": {
+                          "type": "text",
+                          "name": "t:names.text",
+                          "settings": {
+                            "text": "<h5>Nothing Left Behind</h5>",
+                            "width": "fit-content",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "rte",
+                            "font": "var(--font-body--family)",
+                            "font_size": "1rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 0,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_jGkRdJ": {
+                          "type": "text",
+                          "name": "t:names.text",
+                          "settings": {
+                            "text": "<p>Sunscreen, foundation, and stubborn mascara dissolve into the oil, then rinse away with water. No sticky film.</p>",
+                            "width": "fit-content",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "rte",
+                            "font": "var(--font-body--family)",
+                            "font_size": "1rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 0,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "text_hpygHn",
+                        "text_jGkRdJ"
+                      ]
+                    },
+                    "group_LFKQFj": {
+                      "type": "group",
+                      "name": "t:names.group",
+                      "settings": {
+                        "content_direction": "row",
+                        "vertical_on_mobile": true,
+                        "horizontal_alignment": "flex-start",
+                        "vertical_alignment": "center",
+                        "align_baseline": false,
+                        "horizontal_alignment_flex_direction_column": "flex-start",
+                        "vertical_alignment_flex_direction_column": "center",
+                        "gap": 12,
+                        "width": "fill",
+                        "custom_width": 100,
+                        "width_mobile": "fill",
+                        "custom_width_mobile": 100,
+                        "height": "fit",
+                        "custom_height": 100,
+                        "background_media": "none",
+                        "background_color": "",
+                        "video_position": "cover",
+                        "background_image_position": "cover",
+                        "toggle_overlay": false,
+                        "overlay_color": "#00000026",
+                        "overlay_style": "solid",
+                        "gradient_direction": "to top",
+                        "border": "solid",
+                        "border_width": 1,
+                        "border_opacity": 100,
+                        "border_color": "",
+                        "border_radius": 0,
+                        "link": "",
+                        "open_in_new_tab": false,
+                        "placeholder": "",
+                        "padding-block-start": 10,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {
+                        "text_qMREy4": {
+                          "type": "text",
+                          "name": "t:names.text",
+                          "settings": {
+                            "text": "<h5>No Sting Around Your Eyes</h5>",
+                            "width": "fit-content",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "rte",
+                            "font": "var(--font-body--family)",
+                            "font_size": "1rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 0,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        },
+                        "text_mEFmxp": {
+                          "type": "text",
+                          "name": "t:names.text",
+                          "settings": {
+                            "text": "<p>No added fragrance and no essential oils, two common causes of that burning, blurry feeling.</p>",
+                            "width": "fit-content",
+                            "max_width": "normal",
+                            "alignment": "left",
+                            "type_preset": "rte",
+                            "font": "var(--font-body--family)",
+                            "font_size": "1rem",
+                            "line_height": "normal",
+                            "letter_spacing": "normal",
+                            "case": "none",
+                            "wrap": "pretty",
+                            "text_color": "",
+                            "background": false,
+                            "background_color": "#00000026",
+                            "corner_radius": 0,
+                            "padding-block-start": 0,
+                            "padding-block-end": 0,
+                            "padding-inline-start": 0,
+                            "padding-inline-end": 0
+                          },
+                          "blocks": {}
+                        }
+                      },
+                      "block_order": [
+                        "text_qMREy4",
+                        "text_mEFmxp"
+                      ]
                     }
                   },
                   "block_order": [
-                    "text_mGHVHJ"
+                    "text_mGHVHJ",
+                    "group_7NtTC3",
+                    "group_LFKQFj"
                   ]
                 },
                 "accordion_row_hG633d": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "What's Inside? 🌿",
+                    "heading": "What's Inside",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -448,7 +640,7 @@
                     "text_iRJtTN": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>💛 <strong>Grass-Fed Tallow</strong> – Deeply nourishes, mimicking skin’s natural oils<br/>🍊 <strong>Vitamin C (THD Ascorbate)</strong> – Brightens, firms & protects<br/>🌿 <strong>Bakuchiol (Botanical Retinol)</strong> – Smooths fine lines & boosts elasticity<br/>🧡 <strong>Astaxanthin & Buriti Oil</strong> – Ultimate antioxidants for youthful radiance<br/>💦 <strong>Olive Squalane & Jojoba Oil</strong> – Hydrates without greasiness</p><p>✔ <strong>98% Natural | 20% Organic</strong><br/>✔ <strong>Handcrafted in California</strong></p><p><strong>All</strong> <strong>Ingredients:</strong> Grass-Fed Tallow, Raw Mango Butter*, Jojoba Oil*, Olive Squalane, Coconut Fruit Extract, Beeswax*, Arrowroot*, Rosehip Oil*, THD Vitamin C (Tetrahexyldecyl Ascorbate), Blood Orange Oil, Lavender Oil, Star Anise Oil, Buriti Oil, Bakuchiol, Astaxanthin, Vitamin E (natural)</p><p><em>*Ingredient from organic farming</em></p>",
+                        "text": "<h6>Your cleanser is only as good as the oil it's built on.<br/><br/>Most of a cleansing oil is the base oil. We built ours on rice bran and camellia oils, the silky, skin-loving pair prized for leaving skin soft and comfortable.<br/></h6>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -572,7 +764,6 @@
             "text_aEtTtq",
             "buy_buttons_eYQEYi",
             "custom_liquid_ziRjMq",
-            "product_subscription_WhrQaL",
             "accordion_jq6nfy"
           ]
         }
