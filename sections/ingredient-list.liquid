@@ -1,0 +1,169 @@
+{%- liquid
+  assign s = section.settings
+  assign items = s.ingredients
+-%}
+
+{% stylesheet %}
+  .gmd-actives { --gmd-gold:#94742f; --gmd-ink:#1d1a14; --gmd-serif:var(--font-heading-family, Georgia, serif); background:#f9f7f3; padding:48px 0; color:var(--gmd-ink); }
+  .gmd-wrap { max-width:1180px; margin:0 auto; padding:0 20px; }
+  .gmd-head { display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:32px; }
+  .gmd-title { font:400 clamp(30px,4vw,44px)/1.15 var(--gmd-serif); margin:0 0 16px; color:inherit; }
+  .gmd-desc { max-width:700px; margin:0; font-size:18px; line-height:1.6; color:#4d483f; }
+  .gmd-link { background:none; border:0; border-bottom:1px solid var(--gmd-gold); padding:0 0 10px; color:var(--gmd-gold); font:inherit; font-size:14px; letter-spacing:.15em; text-transform:uppercase; white-space:nowrap; cursor:pointer; }
+  .gmd-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+  .gmd-card { position:relative; aspect-ratio:4/5; overflow:hidden; border:0; border-radius:10px; padding:0; background:#3a2a1a; color:#fff; text-align:left; font:inherit; cursor:pointer; }
+  .gmd-card img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .4s; }
+  .gmd-card:hover img { transform:scale(1.04); }
+  .gmd-card-body { position:absolute; inset:auto 0 0; display:flex; flex-direction:column; gap:6px; padding:80px 22px 22px; background:linear-gradient(transparent,rgba(30,20,8,.85)); }
+  .gmd-label { font-size:11px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#e8c877; }
+  .gmd-name { font:400 clamp(20px,2.4vw,30px)/1.15 var(--gmd-serif); }
+  .gmd-more { display:flex; align-items:center; gap:10px; margin-top:8px; font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+  .gmd-plus { display:grid; place-items:center; width:28px; height:28px; border:1px solid #e8c877; border-radius:50%; color:#e8c877; font-size:18px; }
+
+  .gmd-modal { width:min(920px,calc(100% - 32px)); max-height:90vh; padding:0; border:0; border-radius:12px; background:#fbf6ea; color:#1d1a14; overflow:auto; }
+  .gmd-modal::backdrop { background:rgba(40,35,25,.65); backdrop-filter:blur(4px); }
+  .gmd-close { position:absolute; top:14px; right:14px; z-index:2; width:40px; height:40px; border:1px solid #cbb583; border-radius:50%; background:#fbf6ea; color:#94742f; font-size:24px; line-height:1; cursor:pointer; }
+  .gmd-slide { display:grid; grid-template-columns:45% 1fr; min-height:400px; }
+  .gmd-slide-img { width:100%; height:100%; object-fit:cover; }
+  .gmd-info { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:56px 48px 40px; }
+  .gmd-info .gmd-label { color:#94742f; }
+  .gmd-info h3 { font:400 40px/1.15 var(--gmd-serif, Georgia, serif); margin:8px 0; color:inherit; }
+  .gmd-inci { margin:0; font-style:italic; color:#6d665a; }
+  .gmd-text { align-self:stretch; margin-top:20px; padding-top:20px; border-top:1px solid #dcc99a; line-height:1.7; }
+  .gmd-next { margin-top:24px; padding:14px 22px; border:1px solid #b8964e; border-radius:40px; background:none; color:#94742f; font:inherit; letter-spacing:.14em; text-transform:uppercase; cursor:pointer; }
+  .gmd-full { padding:56px 40px 40px; }
+  body:has(.gmd-modal[open]) { overflow:hidden; }
+
+  @media (max-width:989px) { .gmd-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:749px) {
+    .gmd-head { flex-direction:column; align-items:flex-start; }
+    .gmd-grid { gap:12px; }
+    .gmd-card-body { padding:60px 14px 14px; }
+    .gmd-slide { grid-template-columns:1fr; }
+    .gmd-slide-img { height:260px; }
+    .gmd-info { padding:24px; }
+  }
+  @media (prefers-reduced-motion:reduce) { .gmd-card img { transition:none; } }
+{% endstylesheet %}
+
+{%- if items != blank -%}
+<div class="gmd-actives" data-gmd-root>
+  <div class="gmd-wrap">
+    <div class="gmd-head">
+      <div>
+        <h2 class="gmd-title">{{ s.heading | escape }} <em>{{ s.heading_accent | escape }}</em></h2>
+        <p class="gmd-desc">{{ s.description | escape }}</p>
+      </div>
+      {%- if s.full_list != blank -%}
+        <button type="button" class="gmd-link" data-gmd-full>{{ s.link_label | escape }}</button>
+      {%- endif -%}
+    </div>
+
+    <div class="gmd-grid">
+      {%- for item in items -%}
+        <button type="button" class="gmd-card" data-gmd-open="{{ forloop.index0 }}" aria-haspopup="dialog">
+          {%- if item.image.value -%}
+            {{ item.image.value | image_url: width: 700 | image_tag: loading: 'lazy', widths: '300,500,700', sizes: '(min-width: 990px) 25vw, 50vw', alt: item.name.value }}
+          {%- endif -%}
+          <span class="gmd-card-body">
+            <span class="gmd-label">{{ item.label.value | escape }}</span>
+            <span class="gmd-name">{{ item.name.value | escape }}</span>
+            <span class="gmd-more"><span class="gmd-plus" aria-hidden="true">+</span> Learn more</span>
+          </span>
+        </button>
+      {%- endfor -%}
+    </div>
+  </div>
+
+  {%- for item in items -%}
+    <template data-gmd-slide>
+      <div class="gmd-slide">
+        {%- if item.image.value -%}
+          {{ item.image.value | image_url: width: 900 | image_tag: class: 'gmd-slide-img', loading: 'eager', alt: item.name.value }}
+        {%- endif -%}
+        <div class="gmd-info">
+          <span class="gmd-label">{{ item.label.value | escape }}</span>
+          <h3>{{ item.name.value | escape }}</h3>
+          <p class="gmd-inci">{{ item.inci_name.value | escape }}</p>
+          <div class="gmd-text">{{ item.description.value | escape | newline_to_br }}</div>
+          {%- if items.count > 1 -%}
+            <button type="button" class="gmd-next" data-gmd-next>Next ingredient &rarr;</button>
+          {%- endif -%}
+        </div>
+      </div>
+    </template>
+  {%- endfor -%}
+
+  <template data-gmd-list>
+    <div class="gmd-full">{{ s.full_list }}</div>
+  </template>
+
+  <dialog class="gmd-modal" aria-label="Ingredient details">
+    <button type="button" class="gmd-close" data-gmd-close aria-label="Close">&times;</button>
+    <div data-gmd-body aria-live="polite"></div>
+  </dialog>
+</div>
+{%- elsif request.design_mode -%}
+  <p style="text-align:center;padding:40px">Select ingredient entries in the section settings.</p>
+{%- endif -%}
+
+<script>
+(function () {
+  if (window.gmdActivesReady) return;
+  window.gmdActivesReady = true;
+
+  var current = 0;
+
+  function render(root, html) {
+    var body = root.querySelector('[data-gmd-body]');
+    var modal = root.querySelector('.gmd-modal');
+    body.textContent = '';
+    body.insertAdjacentHTML('beforeend', html);
+    if (!modal.open) modal.showModal();
+  }
+
+  function showSlide(root, index) {
+    var slides = root.querySelectorAll('[data-gmd-slide]');
+    current = index % slides.length;
+    render(root, slides[current].innerHTML);
+  }
+
+  document.addEventListener('click', function (e) {
+    var root = e.target.closest('[data-gmd-root]');
+    if (!root) return;
+
+    var card = e.target.closest('[data-gmd-open]');
+    if (card) return showSlide(root, Number(card.getAttribute('data-gmd-open')));
+
+    if (e.target.closest('[data-gmd-next]')) {
+      showSlide(root, current + 1);
+      root.querySelector('[data-gmd-next]').focus();
+      return;
+    }
+
+    if (e.target.closest('[data-gmd-full]')) {
+      return render(root, root.querySelector('[data-gmd-list]').innerHTML);
+    }
+
+    // close button or backdrop click
+    if (e.target.closest('[data-gmd-close]') || e.target.matches('.gmd-modal')) {
+      root.querySelector('.gmd-modal').close();
+    }
+  });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Ingredient List",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Glow-Enhancing" },
+    { "type": "text", "id": "heading_accent", "label": "Heading italic word", "default": "Actives" },
+    { "type": "textarea", "id": "description", "label": "Description" },
+    { "type": "metaobject_list", "id": "ingredients", "label": "Ingredients", "metaobject_type": "active_ingredient" },
+    { "type": "text", "id": "link_label", "label": "Full list link label", "default": "Full ingredient list" },
+    { "type": "richtext", "id": "full_list", "label": "Full ingredient list" }
+  ],
+  "presets": [{ "name": "Ingredient List" }]
+}
+{% endschema %}
