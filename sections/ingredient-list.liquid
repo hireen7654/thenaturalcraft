@@ -65,7 +65,7 @@
         <h2 class="gmd-title">{{ s.heading | escape }} <em>{{ s.heading_accent | escape }}</em></h2>
         <p class="gmd-desc">{{ s.description | escape }}</p>
       </div>
-      {%- if s.full_list != blank -%}
+      {%- if s.full_items != blank -%}
         <button type="button" class="gmd-link" data-gmd-full>{{ s.link_label | escape }}</button>
       {%- endif -%}
     </div>
