@@ -31,7 +31,16 @@
   .gmd-inci { margin:0; font-style:italic; color:#6d665a; }
   .gmd-text { align-self:stretch; margin-top:20px; padding-top:20px; border-top:1px solid #dcc99a; line-height:1.7; }
   .gmd-next { margin-top:24px; padding:14px 22px; border:1px solid #b8964e; border-radius:40px; background:none; color:#94742f; font:inherit; letter-spacing:.14em; text-transform:uppercase; cursor:pointer; }
-  .gmd-full { padding:56px 40px 40px; }
+  .gmd-modal:has(.gmd-full) { width:min(780px,calc(100% - 32px)); }
+    .gmd-full { padding:40px 48px; }
+    .gmd-full h3 { font:400 36px/1.15 var(--gmd-serif); margin:0 0 12px; color:inherit; }
+    .gmd-sub { margin:0 0 24px; color:#6d665a; }
+    .gmd-full .gmd-list { display:grid; grid-auto-flow:column; grid-template-columns:1fr 1fr; grid-template-rows:repeat(var(--gmd-rows),auto); column-gap:40px; margin:0; padding:0; list-style:none; border-top:1px solid #dcc99a; }
+    .gmd-full .gmd-list li { margin:0; padding:10px 0; font-size:15px; border-bottom:1px solid #e6d9b8; }
+    .gmd-without-title { margin:26px 0 10px; text-align:center; font-size:11px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#94742f; }
+    .gmd-full .gmd-without { display:flex; flex-wrap:wrap; justify-content:center; margin:0; padding:0; list-style:none; font-size:15px; }
+    .gmd-full .gmd-without li { margin:0; }
+    .gmd-without li + li::before { content:"·"; margin:0 8px; color:#94742f; }
   body:has(.gmd-modal[open]) { overflow:hidden; }
 
   @media (max-width:989px) { .gmd-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
@@ -42,6 +51,8 @@
     .gmd-slide { grid-template-columns:1fr; }
     .gmd-slide-img { height:260px; }
     .gmd-info { padding:24px; }
+    .gmd-full { padding:64px 20px 28px; }
+    .gmd-full .gmd-list { grid-auto-flow:row; grid-template-columns:1fr; grid-template-rows:none; }
   }
   @media (prefers-reduced-motion:reduce) { .gmd-card img { transition:none; } }
 {% endstylesheet %}
@@ -95,8 +106,27 @@
   {%- endfor -%}
 
   <template data-gmd-list>
-    <div class="gmd-full">{{ s.full_list }}</div>
-  </template>
+    {%- assign list = s.full_items | newline_to_br | strip_newlines | split: '<br />' -%}
+    {%- assign rows = list.size | plus: 1 | divided_by: 2 -%}
+    <div class="gmd-full">
+        <h3>{{ s.full_title | escape }}</h3>
+        <p class="gmd-sub">{{ s.full_subtitle | escape }}</p>
+        <ul class="gmd-list" style="--gmd-rows: {{ rows }}">
+        {%- for entry in list -%}
+            <li>{{ entry | strip | escape }}</li>
+        {%- endfor -%}
+        </ul>
+        {%- if s.without != blank -%}
+        {%- assign free = s.without | newline_to_br | strip_newlines | split: '<br />' -%}
+        <p class="gmd-without-title">Made without</p>
+        <ul class="gmd-without">
+            {%- for entry in free -%}
+            <li>{{ entry | strip | escape }}</li>
+            {%- endfor -%}
+        </ul>
+        {%- endif -%}
+    </div>
+   </template>
 
   <dialog class="gmd-modal" aria-label="Ingredient details">
     <button type="button" class="gmd-close" data-gmd-close aria-label="Close">&times;</button>
@@ -162,7 +192,10 @@
     { "type": "textarea", "id": "description", "label": "Description" },
     { "type": "metaobject_list", "id": "ingredients", "label": "Ingredients", "metaobject_type": "active_ingredient" },
     { "type": "text", "id": "link_label", "label": "Full list link label", "default": "Full ingredient list" },
-    { "type": "richtext", "id": "full_list", "label": "Full ingredient list" }
+    { "type": "text", "id": "full_title", "label": "Popup title", "default": "Full ingredients" },
+    { "type": "text", "id": "full_subtitle", "label": "Popup subtitle" },
+    { "type": "textarea", "id": "full_items", "label": "Ingredients (one per line)" },
+    { "type": "textarea", "id": "without", "label": "Made without (one per line)" }
   ],
   "presets": [{ "name": "Ingredient List" }]
 }
