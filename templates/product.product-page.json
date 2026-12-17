@@ -982,6 +982,21 @@
         "heading": "<h3>Real Women. <em>Real Glow.</em></h3>"
       }
     },
+    "ingredient_list_8GAKry": {
+      "type": "ingredient-list",
+      "name": "Ingredient List",
+      "settings": {
+        "heading": "Glow-Enhancing",
+        "heading_accent": "Actives",
+        "description": "",
+        "ingredients": [
+          "camellia-oil",
+          "rice-bran-oil"
+        ],
+        "link_label": "Full ingredient list",
+        "full_list": ""
+      }
+    },
     "product_recommendations_qggXJq": {
       "type": "product-recommendations",
       "blocks": {
@@ -1129,6 +1144,7 @@
     "main",
     "hero_PE3biJ",
     "product_review_slider_JbKDFL",
+    "ingredient_list_8GAKry",
     "product_recommendations_qggXJq"
   ]
 }
