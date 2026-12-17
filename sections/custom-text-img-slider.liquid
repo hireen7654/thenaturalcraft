@@ -28,6 +28,7 @@
         </div>
     </div>
 </div>
+
 {% stylesheet %}
   .custom-text-img-slider { background:#f9f7f3; padding:24px 0; color:#1c2119; }
   .gmd-slider-wrap { position:relative; max-width:1300px; margin:0 auto; padding:0 58px; }
@@ -46,6 +47,63 @@
     .gmd-arrow { top:25%; }
   }
 {% endstylesheet %}
+
+<script>
+(function () {
+  if (window.gmdSliderReady) return;
+  window.gmdSliderReady = true;
+
+  function init() {
+    document.querySelectorAll('[data-gmd-slider]').forEach(function (el) {
+      var swiperEl = el.querySelector('.swiper');
+      if (swiperEl.swiper) return;
+      new window.Swiper(swiperEl, {
+        slidesPerView: 1.15,
+        spaceBetween: 14,
+        loop: el.getAttribute('data-loop') === 'true',
+        watchOverflow: true,
+        navigation: {
+          prevEl: el.querySelector('.gmd-arrow-prev'),
+          nextEl: el.querySelector('.gmd-arrow-next')
+        },
+        breakpoints: {
+          750: { slidesPerView: 2, spaceBetween: 20 },
+          990: { slidesPerView: 3, spaceBetween: 20 }
+        }
+      });
+    });
+  }
+
+  if (window.Swiper) {
+    init();
+  } else {
+    var script = document.createElement('script');
+    script.src = 'https://cdn.jsdelivr.net/npm/swiper@11.2.6/swiper-bundle.min.js';
+    script.onload = init;
+    document.head.insertAdjacentElement('beforeend', script);
+  }
+
+  document.addEventListener('shopify:section:load', function () {
+    if (window.Swiper) init();
+  });
+
+  // Theme editor: slide to the block the admin selects
+  document.addEventListener('shopify:block:select', function (e) {
+    var slide = e.target.closest('[data-gmd-slider] .swiper-slide');
+    if (!slide) return;
+    var swiper = slide.closest('.swiper').swiper;
+    if (!swiper) return;
+    var slides = Array.prototype.slice.call(swiper.slides);
+    var index = slides.indexOf(slide);
+    if (swiper.params.loop) {
+      swiper.slideToLoop(Number(slide.getAttribute('data-swiper-slide-index')));
+    } else {
+      swiper.slideTo(index);
+    }
+  });
+})();
+</script>
+
 {%  schema %}
 {
     "name": "Custom Text IMG Slider",
@@ -54,7 +112,8 @@
             "type": "text",
             "id": "heading",
             "label": "Heading"
-        }
+        },
+        { "type": "checkbox", "id": "loop", "label": "Loop slides", "default": false }
     ],
     "blocks": [
         {
@@ -69,7 +128,8 @@
     ],
     "presets": [
         {
-            "name": "Custom Text IMG Slider"
+            "name": "Custom Text IMG Slider",
+            "blocks": [{ "type": "slide" }, { "type": "slide" }, { "type": "slide" }, { "type": "slide" }]
         }
     ]
 }
