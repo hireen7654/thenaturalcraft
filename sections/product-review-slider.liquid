@@ -48,11 +48,11 @@
                                 </div>
                                 <div class="review-text">{{ review_text }}</div>
                                 <div class="review-product-card__details">
-                                    <div class="review-product-card__title-price">
+                                    <div class="review-product-card__title">
                                         <a href="{{ product.url }}">
-                                            {% if product.image != blank %}
+                                            {% if product.featured_image != blank %}
                                                 {{
-                                                    product.image
+                                                    product.featured_image
                                                     | image_url: width: 515
                                                     | image_tag:
                                                         loading: 'lazy',
@@ -202,6 +202,7 @@
         letter-spacing: -0.192px;
         text-align: left;
     }
+    .review-product-card__title
 </style>
 
 {% schema %}
