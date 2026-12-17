@@ -6,7 +6,8 @@
  * or related systems. Please exercise caution as any changes
  * made to this file may be overwritten.
  * ------------------------------------------------------------
- */{
+ */
+{
   "sections": {
     "main": {
       "type": "product-information",
@@ -38,6 +39,7 @@
             "media_columns": "two",
             "image_gap": 4,
             "large_first_image": false,
+            "icons_style": "arrow",
             "slideshow_controls_style": "counter",
             "slideshow_mobile_controls_style": "dots",
             "thumbnail_position": "right",
@@ -85,6 +87,22 @@
             "padding-inline-end": 0
           },
           "blocks": {
+            "custom_liquid_K3bNFn": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<!-- UNIVERSAL CUSTOMER RATING -->\n\n<div class=\"universal-rating\">\n  <div class=\"universal-rating-stars\" aria-label=\"5 stars\">\n    ★★★★★\n  </div>\n\n  <span class=\"universal-rating-score\">4.5</span>\n  <span class=\"universal-rating-divider\">|</span>\n  <span class=\"universal-rating-customers\">\n    6,000+ Happy Customers\n  </span>\n</div>\n\n<style>\n  /* MAIN CONTAINER */\n  .universal-rating {\n    display: flex;\n    align-items: center;\n    flex-wrap: wrap;\n    gap: 7px;\n    width: 100%;\n    margin: 0;\n    padding: 0 0 6px;\n    font-family: inherit;\n    line-height: 1.2;\n  }\n\n  /* GOLD STARS */\n  .universal-rating-stars {\n    color: #FFB800;\n    font-size: 13px;\n    letter-spacing: 1px;\n    white-space: nowrap;\n    line-height: 1;\n  }\n\n  /* RATING NUMBER */\n  .universal-rating-score {\n    color: #222222;\n    font-size: 13px;\n    font-weight: 700;\n  }\n\n  /* DIVIDER */\n  .universal-rating-divider {\n    color: #BBBBBB;\n    font-size: 13px;\n  }\n\n  /* CUSTOMER COUNT */\n  .universal-rating-customers {\n    color: #555555;\n    font-size: 13px;\n    font-weight: 400;\n  }\n\n  /* MOBILE */\n  @media screen and (max-width: 749px) {\n    .universal-rating {\n      gap: 5px;\n    }\n\n    .universal-rating-stars {\n      font-size: 12px;\n      letter-spacing: 0.5px;\n    }\n\n    .universal-rating-score,\n    .universal-rating-divider,\n    .universal-rating-customers {\n      font-size: 12px;\n    }\n  }\n</style>"
+              },
+              "blocks": {}
+            },
+            "custom_liquid_qr4V4g": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<div class=\"nc-brand\">\n    <svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\">\n      <path d=\"M17.5 4.5a11.5 11.5 0 1 0 10 17.2A9.2 9.2 0 0 1 17.5 4.5z\" fill=\"#b8923a\"></path>\n      <path d=\"M25 5l.9 2.4 2.4.9-2.4.9L25 11.6l-.9-2.4-2.4-.9 2.4-.9z\" fill=\"#b8923a\"></path>\n      <path d=\"M29 12l.6 1.5 1.5.6-1.5.6L29 16.2l-.6-1.5-1.5-.6 1.5-.6z\" fill=\"#b8923a\"></path>\n    </svg>\n    <span>Hand-Crafted</span>\n    <span class=\"nc-divider\" aria-hidden=\"true\"></span>\n    <span class=\"nc-claim\"><b>88%</b> Naturally Derived</span>\n  </div>\n<style>\n.nc-brand {\n    display: flex;\n    align-items: center;\n    flex-wrap: nowrap;\n    gap: 10px;\n    margin: 0 0 8px;\n    color: #8a6a24;\n    font-size: 17px;\n    font-weight: 400;\n    letter-spacing: 0.1em;\n    white-space: nowrap;\n}\n.nc-brand svg {\n    width: 24px;\n    height: 24px;\n    flex: none;\n}\n.nc-brand .nc-divider {\n    flex: none;\n    width: 1px;\n    height: 16px;\n    background: rgba(184, 146, 58, 0.6);\n}\n.nc-brand .nc-claim {\n    flex: none;\n    color: #5a5246;\n    font-size: 12.5px;\n    font-weight: 500;\n    letter-spacing: 0.14em;\n    text-transform: uppercase;\n    white-space: nowrap;\n}\n</style>"
+              },
+              "blocks": {}
+            },
             "group_icgrde": {
               "type": "group",
               "name": "t:names.header",
@@ -116,6 +134,7 @@
                 "border_opacity": 100,
                 "border_color": "",
                 "border_radius": 0,
+                "link": "",
                 "open_in_new_tab": false,
                 "placeholder": "",
                 "padding-block-start": 0,
@@ -150,13 +169,39 @@
                   },
                   "blocks": {}
                 },
+                "text_VQFLmL": {
+                  "type": "text",
+                  "name": "t:names.text",
+                  "settings": {
+                    "text": "<p>Camellia <em>· </em>Rice <em>· </em>Papaya Enzymes</p>",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "left",
+                    "type_preset": "rte",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "text_color": "",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
                 "price_tVjtKg": {
                   "type": "price",
                   "settings": {
                     "show_sale_price_first": true,
                     "show_installments": false,
                     "show_tax_info": false,
-                    "type_preset": "paragraph",
+                    "type_preset": "h4",
                     "width": "100%",
                     "alignment": "left",
                     "font": "var(--font-body--family)",
@@ -175,6 +220,7 @@
               },
               "block_order": [
                 "text_xrnftG",
+                "text_VQFLmL",
                 "price_tVjtKg"
               ]
             },
@@ -188,6 +234,14 @@
                 "width_percent": 100,
                 "padding-block-start": 0,
                 "padding-block-end": 0
+              },
+              "blocks": {}
+            },
+            "custom_liquid_f9HnQz": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<div class=\"box-info-wrapper\">\n    <div class=\"info-boxes\">\n        <div class=\"info-box\"><strong>Melts It All</strong><span>makeup &amp; sunscreen</span></div>\n        <div class=\"info-box\"><strong>Zero Residue</strong><span>no wash cloth needed</span></div>\n        <div class=\"info-box\"><strong>Extra Gentle</strong><span>around the eyes</span></div>\n    </div>\n</div>\n<style>\n    .box-info-wrapper .info-boxes {\n        display: flex;\n        align-items: center;\n        gap: 8px;\n    }\n    .box-info-wrapper .info-boxes .info-box {\n        padding: 9px 8px 10px;\n        background: #fbf6ea;\n        border: 1px solid rgba(138, 106, 36, 0.35);\n        border-radius: 6px;\n        text-align: center;\n    }\n    .box-info-wrapper .info-boxes strong {\n        display: block;\n        margin: 0 0 2px;\n        font-family: \"Marcellus\", \"Optima\", \"Palatino Linotype\", serif;\n        font-weight: 400;\n        font-size: 21px;\n        line-height: 1.15;\n        color: #8a6a24;\n    }\n    .box-info-wrapper .info-boxes span {\n        display: block;\n        font-size: 14px;\n        line-height: 1.25;\n        color: #3a3326;\n    }\n</style>"
               },
               "blocks": {}
             },
@@ -219,6 +273,7 @@
                 "stacking": true,
                 "text_color": "",
                 "show_pickup_availability": false,
+                "show_physical_stores": true,
                 "gift_card_form": true,
                 "recipient_button_style": "default",
                 "recipient_button_background": "{{ settings.color_palette.background }}",
@@ -301,8 +356,11 @@
             }
           },
           "block_order": [
+            "custom_liquid_K3bNFn",
+            "custom_liquid_qr4V4g",
             "group_icgrde",
             "divider_VJhene",
+            "custom_liquid_f9HnQz",
             "variant_picker_R3rGDr",
             "buy_buttons_eYQEYi",
             "text_aEtTtq"
