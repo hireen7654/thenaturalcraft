@@ -32,6 +32,15 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" >
     {{ 'owl.carousel.min.css' | asset_url | stylesheet_tag }}
     {{ 'owl.theme.default.min.css' | asset_url | stylesheet_tag }}
+
+    <style>
+      .product-template .accordion .details__header {
+        font-weight: 400;
+        font-size: 19px;
+        line-height: 1.25;
+        color: #1d1a16;
+      }
+    </style>
   </head>
 
   <body class="{{ template.name }}-template template-{{ template.suffix }} page-width-{{ settings.page_width }} card-hover-effect-{{ settings.card_hover_effect }}">
