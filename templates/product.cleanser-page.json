@@ -1170,7 +1170,12 @@
       "type": "product-review-slider",
       "name": "Product Review Slider",
       "settings": {
-        "heading": "<h3>Real Women. <em>Real Glow.</em></h3>"
+        "heading": "<h3>Real Women. <em>Real Glow.</em></h3>",
+        "reviews": [
+          "liz-l",
+          "bree-s",
+          "marsha-b"
+        ]
       }
     },
     "ingredient_list_8GAKry": {
