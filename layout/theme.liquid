@@ -34,7 +34,7 @@
     {{ 'owl.theme.default.min.css' | asset_url | stylesheet_tag }}
 
     <style>
-      .index-template .header-logo img {
+      .index-template header:not([data-sticky-state="active"]) .header-logo img {
         filter: brightness(0) invert(1);
       }
       .product-template .accordion .details__header {
