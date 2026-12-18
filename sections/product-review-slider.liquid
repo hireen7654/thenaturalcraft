@@ -1,5 +1,5 @@
 {% liquid
-  assign reviews = shop.metaobjects.dream_balm_review.values
+  assign reviews = section.settings.reviews
 %}
 
 
@@ -274,7 +274,7 @@
             "id": "heading",
             "label": "Header Text"
         },
-        { "type": "metaobject_list", "id": "reviews", "label": "Reviews", "metaobject_type": "active_ingredient" },
+        { "type": "metaobject_list", "id": "reviews", "label": "Reviews", "metaobject_type": "dream_balm_review" },
     ],
     "presets": [
         {
