@@ -17,8 +17,8 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "&nbsp;Winter Glow Sale ✨ | Hurry! Save 15% Sitewide&nbsp;",
-            "link": "",
+            "text": "&nbsp;Winter Glow Sale ✨ | Hurry! Save 25% Sitewide | Use Code: new25",
+            "link": "https://thenaturalcraft-euklwqd6.myshopify.com/discount/new25",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
             "weight": "",
@@ -161,7 +161,7 @@
         "bubble_text_color": "",
         "enable_transparent_header_home": true,
         "home_inverse_logo": false,
-        "text_color_transparent_home": "#FFFFFF",
+        "text_color_transparent_home": "#ffffff",
         "enable_transparent_header_product": false,
         "product_inverse_logo": false,
         "text_color_transparent_product": "",
