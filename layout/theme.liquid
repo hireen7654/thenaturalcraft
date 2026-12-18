@@ -34,6 +34,9 @@
     {{ 'owl.theme.default.min.css' | asset_url | stylesheet_tag }}
 
     <style>
+      .index-template .header-logo img {
+        filter: brightness(0) invert(1);
+      }
       .product-template .accordion .details__header {
         font-weight: 400;
         font-size: 19px;
