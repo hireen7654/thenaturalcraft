@@ -1197,55 +1197,6 @@
         "without": "Mineral oil · Silicones · Added fragrance · Essential oils · Preservatives"
       }
     },
-    "custom_text_img_slider_MwWEke": {
-      "type": "custom-text-img-slider",
-      "blocks": {
-        "slide_aURBY4": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Buriti_Oil.jpg",
-            "title": "Buriti Fruit",
-            "text": "<p>Rich in Vitamins A & E, this antioxidant powerhouse protects against environmental stress and deeply nourishes.</p>"
-          }
-        },
-        "slide_QqDWBw": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/image_fx__59.jpg",
-            "title": "THD Vitamin C",
-            "text": "<p>A highly stable, oil-soluble form of Vitamin C that brightens, evens skin tone, and boosts collagen production.</p>"
-          }
-        },
-        "slide_XGAgbf": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Bakuchiol.jpg",
-            "title": "Bakuchiol",
-            "text": "<p>A gentle, plant-based retinol alternative that smooths fine lines, firms skin, and enhances elasticity without irritation.</p>"
-          }
-        },
-        "slide_WTNy68": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/Grass-Fed-Tallow_1.jpg",
-            "title": "Grass-Fed Tallow",
-            "text": "<p>Deeply hydrates, replenishes nutrients, and strengthens the skin barrier for long-lasting moisture.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "slide_aURBY4",
-        "slide_QqDWBw",
-        "slide_XGAgbf",
-        "slide_WTNy68"
-      ],
-      "name": "Custom Text IMG Slider",
-      "settings": {
-        "heading": "<h2>Glow-Enhancing Actives</h2>",
-        "subtext": "<p>Tallow infused with nature’s most powerful actives & antioxidants—handcrafted to deeply nourish, restore, and reveal your most radiant glow.</p>",
-        "loop": false
-      }
-    },
     "single_review_section_8fMiJ6": {
       "type": "single-review-section",
       "name": "Single Review Section",
@@ -1262,7 +1213,7 @@
         "image_RwUWMG": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/2e371af4-4c97-401a-8a25-107de89a28c5_2edc16af-4d22-4f49-bfae-164b1f4f3a33.jpg",
+            "image": "shopify://shop_images/9b42c6ff-226e-4285-86ce-0c38fd78f4d7.jpg",
             "link": "",
             "image_ratio": "square",
             "width": "fill",
@@ -1325,7 +1276,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h3>Radiant, Smooth &<em> Even-Toned Skin</em></h3>",
+                "text": "<h3>Clean, Calm &<em> Comfortable Skin</em></h3>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1371,7 +1322,7 @@
                 "accordion_row_iYBUP7": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "💖Glow Your Face",
+                    "heading": "Glow Your Face",
                     "open_by_default": true,
                     "icon": "none",
                     "width": 20
@@ -1410,7 +1361,7 @@
                 "accordion_row_Xr4kxX": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "🌿Nourish Your Neck",
+                    "heading": "Nourish Your Neck",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -1449,7 +1400,7 @@
                 "accordion_row_Hfmx3i": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "💋Restore Your Lips",
+                    "heading": "Restore Your Lips",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
@@ -1812,7 +1763,6 @@
     "hero_PE3biJ",
     "product_review_slider_JbKDFL",
     "ingredient_list_8GAKry",
-    "custom_text_img_slider_MwWEke",
     "single_review_section_8fMiJ6",
     "section_YPCkBb",
     "what_we_section_PJTezp",
